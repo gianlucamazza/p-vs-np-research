@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+[.][0-9]+[.][0-9]+$"
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9]+(-[A-Z0-9]+)+$"
+          },
+          "type": {
+            "enum": [
+              "Definition",
+              "Axiom",
+              "Assumption",
+              "Conjecture",
+              "Lemma",
+              "Theorem",
+              "Proof",
+              "Counterexample",
+              "Algorithm",
+              "Experiment",
+              "Barrier",
+              "Reference"
+            ]
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "artifact": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_.-]+(/[A-Za-z0-9_.-]+)+$"
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https://"
+          }
+        },
+        "required": [
+          "id",
+          "type",
+          "label"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string",
+            "pattern": "^[A-Z0-9]+(-[A-Z0-9]+)+$"
+          },
+          "relation": {
+            "enum": [
+              "DEPENDS_ON",
+              "IMPLIES",
+              "CONTRADICTS",
+              "GENERALIZES",
+              "SPECIALIZES",
+              "EQUIVALENT_TO",
+              "INVALIDATES",
+              "VERIFIED_BY",
+              "REQUIRES"
+            ]
+          },
+          "target": {
+            "type": "string",
+            "pattern": "^[A-Z0-9]+(-[A-Z0-9]+)+$"
+          }
+        },
+        "required": [
+          "source",
+          "relation",
+          "target"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "version",
+    "nodes",
+    "edges"
+  ],
+  "additionalProperties": false
+}

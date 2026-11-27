@@ -1,0 +1,111 @@
+{
+  "claim": "GRAPH-01",
+  "simple_undirected": true,
+  "rows": [
+    {
+      "vertices": 0,
+      "graphs": 1,
+      "checks": {
+        "clique": {
+          "cases": 2,
+          "yes": 1,
+          "max_frontier": 1
+        },
+        "color": {
+          "cases": 2,
+          "yes": 2,
+          "max_frontier": 1
+        },
+        "hamilton": {
+          "cases": 1,
+          "yes": 0,
+          "max_frontier": 1
+        }
+      }
+    },
+    {
+      "vertices": 1,
+      "graphs": 1,
+      "checks": {
+        "clique": {
+          "cases": 3,
+          "yes": 2,
+          "max_frontier": 2
+        },
+        "color": {
+          "cases": 3,
+          "yes": 2,
+          "max_frontier": 1
+        },
+        "hamilton": {
+          "cases": 1,
+          "yes": 0,
+          "max_frontier": 1
+        }
+      }
+    },
+    {
+      "vertices": 2,
+      "graphs": 2,
+      "checks": {
+        "clique": {
+          "cases": 8,
+          "yes": 5,
+          "max_frontier": 4
+        },
+        "color": {
+          "cases": 8,
+          "yes": 5,
+          "max_frontier": 2
+        },
+        "hamilton": {
+          "cases": 2,
+          "yes": 0,
+          "max_frontier": 1
+        }
+      }
+    },
+    {
+      "vertices": 3,
+      "graphs": 8,
+      "checks": {
+        "clique": {
+          "cases": 40,
+          "yes": 24,
+          "max_frontier": 9
+        },
+        "color": {
+          "cases": 40,
+          "yes": 24,
+          "max_frontier": 6
+        },
+        "hamilton": {
+          "cases": 8,
+          "yes": 1,
+          "max_frontier": 9
+        }
+      }
+    },
+    {
+      "vertices": 4,
+      "graphs": 64,
+      "checks": {
+        "clique": {
+          "cases": 384,
+          "yes": 215,
+          "max_frontier": 31
+        },
+        "color": {
+          "cases": 384,
+          "yes": 233,
+          "max_frontier": 36
+        },
+        "hamilton": {
+          "cases": 64,
+          "yes": 10,
+          "max_frontier": 31
+        }
+      }
+    }
+  ]
+}
