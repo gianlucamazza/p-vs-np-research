@@ -1,0 +1,205 @@
+{
+  "git_commit": "91c1904c28473291bf2665979286769f3dbd75aa",
+  "release_manifest_sha256": "f4c4b46c6d0df28b8c4880fdca259c43218954b499793338f3651633c10fed74",
+  "formal_result_sha256": "798db8d43a0cfe9e2599236d1d0e754df8c3a20dcb48d4b9c71f38b2f0962e41",
+  "reviewed_report_sha256": "605de0b7f76e7ffe3093174b12fd2842f7907881eb4481d74942957c51973726",
+  "checkout": "fresh local Git clone; empty project build; pinned external Mathlib package cache reused; isolated Python 3.12.14 with hash-verified wheels",
+  "replay": {
+    "format": 1,
+    "started_utc": "2026-11-27T21:57:04+00:00",
+    "profile": "full",
+    "max_parallel_jobs": 3,
+    "jobs": [
+      {
+        "id": "blind-seal",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 0.0045,
+        "stdout_sha256": "c164e9af10b97d0aa22d41868fa87d6a5607d9187aba1cc29d09edacdaabba0b"
+      },
+      {
+        "id": "circuit-census",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 0.1878,
+        "stdout_sha256": "4bcfc015f35a4e5d2159136054d9274bfbfb092440b97c76dcb6329f0e5d8e2b"
+      },
+      {
+        "id": "claims",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 0.2647,
+        "stdout_sha256": "c2b584c2032620ddcb0ffbedca7ca98de3079d86792a08bcbe144ae6815cf339"
+      },
+      {
+        "id": "graph-encodings",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 0.0834,
+        "stdout_sha256": "c33af0d390ec3df60aad358face5c36ae5170bd3e68784ba35934b52653c8e8f"
+      },
+      {
+        "id": "integrity",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 0.0553,
+        "stdout_sha256": "45551a5035a336b1cabadf3edd20fc6f7617170267b9caa32426b23e3cb81788"
+      },
+      {
+        "id": "kernel",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 15.3131,
+        "stdout_sha256": "fc6df5522e31221f397e82620e81cbabc3359a6816d8e087c0161426b1d22e3d"
+      },
+      {
+        "id": "markdown-links",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 0.0441,
+        "stdout_sha256": "96f5eadf3088faa200bf23c1f94e8e7d391ca97be5388e42de5051f1282ecaae"
+      },
+      {
+        "id": "matrix-trace",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 0.0323,
+        "stdout_sha256": "6c5d752e7a1f95a4b5c5ddf5268a878f43af8a113708e3854df9411bc3102ca5"
+      },
+      {
+        "id": "python-tests",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 3.6786,
+        "stdout_sha256": "0a0c66f0bea44743e2c2773ad38e3630401f995be7e7a890850a394b05fb96f2"
+      },
+      {
+        "id": "resolution",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 0.044,
+        "stdout_sha256": "3e946c8628cef4d532c34b2cb535de51377ce7dace849952c53af5afbfd296be"
+      },
+      {
+        "id": "review-07",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 0.2032,
+        "stdout_sha256": "1e05bf0544c36f15a642f61d5bd052565853f3e98a3700694fb5f3dbb9350a2f"
+      },
+      {
+        "id": "review-07-final",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 1.0959,
+        "stdout_sha256": "d8f205199b3873237749477114d0a9e6ba0f8e5f8e97e4f5552a534550e8bc97"
+      },
+      {
+        "id": "review-07-goals",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 1.5558,
+        "stdout_sha256": "55fefb42ae11261180467ba552f2cbf51e0e137e121a5461bbf7d7df7853bffc"
+      },
+      {
+        "id": "review-07-ktrees",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 0.1584,
+        "stdout_sha256": "353201eee8103bcf37324f2951f6ca0da708ecf27d7deb372904b431df656732"
+      },
+      {
+        "id": "review-07-order",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 0.0684,
+        "stdout_sha256": "6e1bb439a408ef36e5e46c7527c73f205b9e1b82a43dad7994ef457ab359226a"
+      },
+      {
+        "id": "review-10-digraphs",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 1.0852,
+        "stdout_sha256": "d7edf9e005ce2dca03b1c60c8b148002a616f96fda6336bbff4ba13ced32f935"
+      },
+      {
+        "id": "review-10-enumeration",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 0.604,
+        "stdout_sha256": "8ab0813037823a01cbbe7fa3762f7ae4359a2c0983747155fa7f235cbc0d5935"
+      },
+      {
+        "id": "review-10-import-audit",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 1.4592,
+        "stdout_sha256": "797d5ccd70b870f70e21d77d1bcf8c000fa03a7ee7588fa8d2e00d2d0f26c7fd"
+      },
+      {
+        "id": "review-10-separate-proof",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 0.1619,
+        "stdout_sha256": "29afa2acf0acf33272ed69e90d394765b0e7d52482106627f4a7c5853ac55a07"
+      },
+      {
+        "id": "review-10-twotrees",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 0.7745,
+        "stdout_sha256": "1cf00145671367f6f728cbb6ce90f6bd14187a9d56031c38b42dc934e00209ad"
+      },
+      {
+        "id": "sat-benchmark-structure",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 3.5974,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "sat-refutations",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 0.8568,
+        "stdout_sha256": "f79877d7e10257357302a8f0015a03b33af725ffd50a4ee4d011eb41e8a631db"
+      },
+      {
+        "id": "sat-replay",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 1.583,
+        "stdout_sha256": "647c84cdb85bb70df90be509fe6bef7314b62ddf2635bf2e432c7844bcf57bde"
+      },
+      {
+        "id": "signed-parity",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 16.5747,
+        "stdout_sha256": "662274d1ae4cfa9486aa67fbe5d0a045148f5abd0645dfc5adc5a4853b2e4f51"
+      },
+      {
+        "id": "stage-two-seal",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 0.0047,
+        "stdout_sha256": "0b6d0a2f70adca88403be5a54212d4e2ed0ecfaa35970aacfbb2c0479eead16d"
+      },
+      {
+        "id": "tree-prufer",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 23.7063,
+        "stdout_sha256": "7a0bf9fea5c1b0ccb41e0278c7de349fd90bd2fefcaebc52cf8e43c2cf5ec88a"
+      },
+      {
+        "id": "tree-shapes",
+        "status": "PASS",
+        "exit_code": 0,
+        "elapsed_s": 10.5853,
+        "stdout_sha256": "57bd5d68861f5fe06c541a3071b02b4af525366b0ff347661dad007a11804f0c"
+      }
+    ],
+    "finished_utc": "2026-11-27T21:57:36+00:00"
+  }
+}

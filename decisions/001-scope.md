@@ -1,6 +1,6 @@
 # Decisioni del primo ciclo
 
-È stato inizializzato un repository Git locale su main. La consegna include il checkout e la sua storia Git trasferibile. La pubblicazione su un account, la scelta della visibilità e la presentazione a una rivista richiedono una destinazione indicata dall'autore.
+Il primo ciclo si è chiuso sul branch main con il commit `91c1904`. Il checkout, la storia Git e il verbale di riproduzione sono stati distribuiti insieme. Il verbale è consultabile anche nel repository. [Verifica del primo ciclo](../reports/cycle-001-release.json)
 
 La ricerca finanzia due linee matematiche indipendenti, frontiere e parità grafica, e una terza ricerca di confutazioni finite. Per la priorità si usano fonti primarie e una ricerca mirata dei precedenti. «Derivato nel ciclo» descrive la provenienza interna di un argomento. Una rivendicazione di priorità richiederebbe un esame specialistico ulteriore.
 

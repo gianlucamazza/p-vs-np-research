@@ -1,38 +1,33 @@
-# p-vs-np-research
+# P vs NP research
 
-Programma riproducibile di ricerca su P contro NP. **Il problema resta aperto.** Il primo ciclo ha dimostrato e formalizzato un teorema estremale su una famiglia di funzioni booleane, ha sottoposto ad audit due percorsi combinatori indipendenti e ha archiviato gli insuccessi con i rispettivi testimoni.
+A reproducible research program in computational complexity. **P versus NP is open.** This repository contains Lean 4 proofs for restricted models, exact finite experiments, and counterexamples to candidate arguments. The first cycle studies the information retained at a fixed cut in a Boolean relation. [Italian overview](README.it.md) · [Official problem statement](https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf)
 
-| Per iniziare | Contenuto |
-| --- | --- |
-| [Stato della ricerca](RESEARCH_STATUS.md) | Risultato più forte, censimenti, controlli, limiti e classificazione del ciclo. |
-| [Rapporto in PDF](reports/P_vs_NP_rapporto.pdf) | Sintesi autonoma in italiano con teorema, dimostrazione, dati e obblighi successivi. |
-| [Nota matematica su SAT-04](reports/nota-di-ricerca.md) | Enunciato e dimostrazione leggibile del massimo 2ⁿ−n e del caso di uguaglianza. |
-| [Obblighi aperti](ROADMAP.md) | Secondo massimo, 3-tree, modelli generali, riduzioni e formalizzazione. |
-| [Statuto](RESEARCH_CHARTER.md) e [ruoli](agents/roles.md) | Obiettivo, condizioni di arresto, autori, revisori, indipendenza e budget. |
-| [Problema e modello](definitions/problem.md) | Definizioni di Cook, costi in bit, uniformità e obiettivi equivalenti. |
-| [Letteratura](REFERENCES.md) e [barriere](literature/barriers.md) | 36 riferimenti, dati editoriali, ipotesi e applicabilità. |
-| [Registro dei claim](protocols/claims.json) e [grafo](knowledge-graph/graph.json) | Stati, prove, ipotesi, dipendenze tipate e collegamenti ai testimoni. |
-| [Controllo Lean](formal/verification/README.md) e [audit finale](reviews/07-final.md) | 43 teoremi nominativi, audit degli assiomi, verifiche indipendenti e controlli negativi. |
-| [Esecuzione del ciclo](reports/cycle-run.json) | Job effettivamente eseguiti, codici d'uscita, tempi e impronte degli output. |
+## What we proved
 
-## Riprodurre il ciclo
+Let a weakly connected loopless digraph on *n* vertices constrain two bit vectors. Selecting a vertex in the first vector requires that vertex and each of its outgoing neighbors in the second. The vectors must have equal parity. Read the entire first vector, then count the **distinct nonempty sets of possible second vectors**. For *n* ≥ 3, their maximum over all such graphs is **2ⁿ − n**. For *n* ≥ 4, precisely the inward stars attain it, up to vertex labels. Both vectors can always be zero. The theorem therefore measures exact representation at that cut. [Proof in Lean](formal/lean/PvsNP/HybridStar.lean) · [Mathematical argument](reports/nota-di-ricerca.md) · [Independent review](reviews/07-final.md)
 
-Su Linux x86-64 usare CPython 3.12.14, un compilatore C++17, Git, curl, tar e zstd. I dati, gli algoritmi e le prove sono nel checkout. La prima installazione accede alle dipendenze; la cache di compilazione è esclusa dalla distribuzione.
+The next extremal question is open. Among oriented trees other than an inward star, a star with one subdivided arm achieves `3·2^(n−2) − n + 2` for all *n* ≥ 4. Enumeration confirms this is the maximum through ten vertices. A proof for arbitrary size or a counterexample would settle the conjecture. [Conjecture and construction](conjectures/SAT_second_extremum.md)
+
+## Reproduce the results
+
+From the repository root, these checks use only the Python standard library.
 
 ```bash
-python3.12 -m venv .venv
-. .venv/bin/activate
-python -m pip install --only-binary=:all: --require-hashes -r requirements.lock
-bash formal/verification/install-lean.sh "$PWD/.run/toolchains"
-export PATH="$PWD/.run/toolchains/lean-4.19.0-linux/bin:$PATH"
-(cd formal/lean && lake exe cache get Mathlib.Data.Fintype.BigOperators Mathlib.Data.Fintype.Powerset Mathlib.Logic.Relation)
-python orchestrator/run.py --full
+python3 validators/integrity.py
+python3 experiments/MC_census.py --check
 ```
 
-Il runner controlla l'integrità prima di eseguire gli altri job, rifiuta piani ciclici, registra errori e blocca i dipendenti. Un errore produce exit code diverso da zero. La receipt di ogni esecuzione ha un nome univoco in .run/. Il profilo standard esegue tutti i controlli salvo i due censimenti estesi sulle forme di alberi. Per il solo replay della prova usare `python formal/verification/check.py` dalla radice dopo l'installazione. Per le sole verifiche di file si può usare `python validators/integrity.py` con la libreria standard.
+For the 27-job replay, install the pinned Python and Lean dependencies using the reproduction guide, then run `python orchestrator/run.py --full`. The same command runs in GitHub Actions. Its output includes a JSON record with exit codes, timings and output hashes. [Setup and commands](docs/reproduction.md) · [Verification workflow](.github/workflows/verify.yml)
 
-La versione distribuita comprende la storia Git. Dopo l'estrazione si può verificare il checkout con `git status --short` e ispezionare la versione con `git log -1`. Il workflow in .github/workflows/verify.yml ripete il profilo completo su Ubuntu. Il verbale incluso proviene dall'esecuzione locale.
+## Explore the evidence
 
-## Lettura dei risultati
+| Question | Location |
+| --- | --- |
+| Which results are proved, conjectural or falsified? | [Research status](RESEARCH_STATUS.md), [claim registry](protocols/claims.json), [dependency graph](knowledge-graph/graph.json) |
+| What did the kernel actually check? | [Formal model](formal/lean/README.md), [43 theorem roots and their axioms](formal/verification/results.json), [kernel replay](formal/verification/README.md) |
+| Which experiments can I repeat? | [SAT residuals and trees](experiments/EA_replay.md), [signed graph algorithms](algorithms/PC-parity/README.md), [minimum NOR circuits](proofs/MC-census.md) |
+| Where are the counterexamples and reviews? | [Failed attempts](literature/failure-ledger.md), [counterexample corpus](counterexamples/), [review chronology](reviews/README.md) |
+| What are the open obligations and relevant prior results? | [Roadmap](ROADMAP.md), [bibliography](REFERENCES.md), [barrier analysis](literature/barriers.md) |
+| How was the first research cycle conducted? | [Charter](RESEARCH_CHARTER.md), [agent roles](agents/roles.md), [archived verification records](reports/README.md) |
 
-I tempi e i picchi di allocazione nei benchmark descrivono questa macchina. I conteggi esatti e gli output canonici si confrontano separatamente. Un risultato per la larghezza di una rappresentazione, la verifica di un certificato o una ricerca esaustiva a numero fissato di variabili ha la portata indicata nel suo record. Il registro invalidato è parte della consegna. [Protocollo dei gate](protocols/README.md) · [Tentativi falliti](literature/failure-ledger.md)
+The project records when reviewers reconstructed an argument independently and when the Lean kernel checked it. Research and review used separate sessions of the same model family. Bibliographic priority for the extremal theorem remains open. [Contribution guide](CONTRIBUTING.md)
