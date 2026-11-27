@@ -1,0 +1,34 @@
+{
+  "levels": [
+    {
+      "fixed_order_graphs": 1,
+      "one_tree_insufficient": 0,
+      "vertices": 3
+    },
+    {
+      "fixed_order_graphs": 3,
+      "one_tree_insufficient": 0,
+      "vertices": 4
+    },
+    {
+      "fixed_order_graphs": 15,
+      "one_tree_insufficient": 0,
+      "vertices": 5
+    },
+    {
+      "fixed_order_graphs": 105,
+      "one_tree_insufficient": 12,
+      "vertices": 6
+    },
+    {
+      "fixed_order_graphs": 945,
+      "one_tree_insufficient": 246,
+      "vertices": 7
+    }
+  ],
+  "three_sun": {
+    "max_in_one_tree": 3,
+    "spanning_trees": 54,
+    "triangles": 4
+  }
+}

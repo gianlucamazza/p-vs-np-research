@@ -1,0 +1,63 @@
+{
+  "F-MODEL": [
+    "PvsNP.prefix_local",
+    "PvsNP.finite_branch_iff",
+    "PvsNP.output_step_bound",
+    "PvsNP.output_length_le_time",
+    "PvsNP.head_step_bound",
+    "PvsNP.head_distance_le_time",
+    "PvsNP.halted_tick",
+    "PvsNP.halted_run_stable"
+  ],
+  "F-CLASS": [
+    "PvsNP.liftDet_run",
+    "PvsNP.p_subset_np",
+    "PvsNP.p_subset_pspace",
+    "PvsNP.p_subset_exp"
+  ],
+  "F-RED": [
+    "PvsNP.polyComputes_length",
+    "PvsNP.sequence_bound",
+    "PvsNP.reduction_pipeline"
+  ],
+  "F-COMPLETE": [
+    "PvsNP.complete_criterion"
+  ],
+  "F-EQ": [
+    "PvsNP.eqClauses_iff",
+    "PvsNP.equality_injective",
+    "PvsNP.equality_width",
+    "PvsNP.equality_reachable",
+    "PvsNP.equality_tight",
+    "PvsNP.stream_equality_width"
+  ],
+  "F-HYBRID": [
+    "PvsNP.Hybrid.holes_iff",
+    "PvsNP.Hybrid.no_holes",
+    "PvsNP.Hybrid.singleton_dead",
+    "PvsNP.Hybrid.pair_forces_full"
+  ],
+  "F-RES": [
+    "PvsNP.Resolution.derivation_sound",
+    "PvsNP.Resolution.empty_refutation"
+  ],
+  "SAT-04": [
+    "PvsNP.Hybrid.exact_maximum",
+    "PvsNP.Hybrid.loopless_equality_iff",
+    "PvsNP.Hybrid.star_attains",
+    "PvsNP.Hybrid.star_connected",
+    "PvsNP.Hybrid.star_lower"
+  ],
+  "F-HCOUNT": [
+    "PvsNP.Hybrid.connected_equality_forces_star",
+    "PvsNP.Hybrid.connected_upper",
+    "PvsNP.Hybrid.equality_forces_star",
+    "PvsNP.Hybrid.language_mem",
+    "PvsNP.Hybrid.live_plus_losses_le",
+    "PvsNP.Hybrid.selected_card",
+    "PvsNP.Hybrid.sink_upper",
+    "PvsNP.Hybrid.two_target_bound",
+    "PvsNP.Hybrid.two_target_strict",
+    "PvsNP.Hybrid.upper_no_isolates"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "reviewer": "07",
+  "stationary": {
+    "maps": 81,
+    "maximum": 18,
+    "pairs": 3321,
+    "pairs_attaining_maximum": 12,
+    "profiles": 24
+  },
+  "viable_by_depth": [
+    49,
+    39,
+    33,
+    9,
+    0
+  ]
+}

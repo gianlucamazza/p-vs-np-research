@@ -1,0 +1,193 @@
+[
+  {
+    "agent": "A05",
+    "path": "proofs/PC-portfolio.md",
+    "sha256": "701d638d396a436baad6b0a94efa7cfbd12fcf7e93bac0c5628b3fa042b6343a",
+    "claims": [
+      "PC-PORTK"
+    ],
+    "bases": {
+      "PC-PORTK": "cb61845383eff40cda0fb37727514e5d48181a0376f6ed7467514c0111115259"
+    },
+    "subjects": {
+      "PC-PORTK": "cb9ec96aa3bdc8a65579b0d53ed9bb5b153590c658163faad47737b777ca6bea"
+    }
+  },
+  {
+    "agent": "A07",
+    "path": "reviews/07-final.md",
+    "sha256": "605aba0d742ae37e95d96350f4e4aa1b1114e6c31d09a3776ca52c424f4345c0",
+    "claims": [
+      "MC-CENSUS-2",
+      "PC-TRACE",
+      "SAT-04"
+    ],
+    "bases": {
+      "MC-CENSUS-2": "74bf2ffef6e3caac7e94e4b994095827dd65a056eab10460330ef3ffd494692b",
+      "PC-TRACE": "ded099434ba183f30b7abcaa1d36118bfa601da11361fa27ee3c56969d8a39f6",
+      "SAT-04": "839019b83de4e6d019fb5f897ff79ab3ead07e3599e7852198c74dc1a576405e"
+    },
+    "subjects": {
+      "MC-CENSUS-2": "d7c765d0336d14a9abe20122d4604f0380ae5ac504089f39caca48eaa49e680c",
+      "PC-TRACE": "61b2e8af7a1d13763e26d441da83128a0aaa2dbdf9edf71a93993e27d182d801",
+      "SAT-04": "992cf9d9f97ea5da7cd92c267919dfe99044b7f706bd43a33d2d0a08b5191ac7"
+    }
+  },
+  {
+    "agent": "A07",
+    "path": "reviews/07-stage2.md",
+    "sha256": "6883e391bbc214cbea0121e93c14473c95940d705b610ffd9c998f2a686dbb55",
+    "claims": [
+      "F-HCOUNT",
+      "GRAPH-01",
+      "PC-CNF",
+      "PC-LOCAL",
+      "PC-ORDER",
+      "PC-ORDERFALSE",
+      "PC-POLICY",
+      "PC-PORT2",
+      "PC-POT",
+      "RES-01",
+      "RES-02",
+      "SAT-01",
+      "SAT-02",
+      "SAT-04",
+      "SAT-06",
+      "SAT-07",
+      "SAT-ALG",
+      "SAT-MONOTONE"
+    ],
+    "bases": {
+      "F-HCOUNT": "bf8c4bbb1a8e3bef526983491359c7888f585370ba8b4f8e798fd7bcaec84ffc",
+      "GRAPH-01": "d558ce37e8756d94b46ca939c68c39462622217402f52dd6161d665288a85c9a",
+      "PC-CNF": "ba255c5beb46af1151c962762605bf73dfc5c683e38a15ab1a8c5e18a22ffc1f",
+      "PC-LOCAL": "e849de3ca1381d4eb50beb6c3949bcdbf740093a480fc047e6bafbdec18a7a0c",
+      "PC-ORDER": "cb61845383eff40cda0fb37727514e5d48181a0376f6ed7467514c0111115259",
+      "PC-ORDERFALSE": "e233aa7a613c5a58a6b5a8d807257e2316e08426499ac42bca4f36877ac6777a",
+      "PC-POLICY": "cb61845383eff40cda0fb37727514e5d48181a0376f6ed7467514c0111115259",
+      "PC-PORT2": "61ca449224a23d0c19e3b0055009b8ad8890a5022d72840b7b0363a5cde160c6",
+      "PC-POT": "3f64fccd061698f862506985734d2688d458bfa68b3ab7f5caed097170558f05",
+      "RES-01": "3b6cc943daf59caf9d32e30928b819d1d987e329ef0802cfd24dbc267e2318ec",
+      "RES-02": "3b6cc943daf59caf9d32e30928b819d1d987e329ef0802cfd24dbc267e2318ec",
+      "SAT-01": "18e4d241ee8ccabd27322591b2feee123f0edf4ad4ea6dfebe633e5f64463545",
+      "SAT-02": "68ca6ffac5b5dd1f13bea79c1a322807501e64443c16e31a7ae73461e96bed05",
+      "SAT-04": "839019b83de4e6d019fb5f897ff79ab3ead07e3599e7852198c74dc1a576405e",
+      "SAT-06": "f7f09816d3afa24cf4652d3f0d4d9c9b4cf232e5a490189802fc619b2a3b0fe4",
+      "SAT-07": "bf8c4bbb1a8e3bef526983491359c7888f585370ba8b4f8e798fd7bcaec84ffc",
+      "SAT-ALG": "18e4d241ee8ccabd27322591b2feee123f0edf4ad4ea6dfebe633e5f64463545",
+      "SAT-MONOTONE": "f7f09816d3afa24cf4652d3f0d4d9c9b4cf232e5a490189802fc619b2a3b0fe4"
+    },
+    "subjects": {
+      "F-HCOUNT": "79974edb1d78acde863917ef7aa3aed39ca3fc7323426a486d84b6c5a13215a9",
+      "GRAPH-01": "67134ee7e23c7c261e4c461facfc79628c354de4787e9d17d5f967a09a110b1a",
+      "PC-CNF": "5a50608a720ac5c28a7aaf4dac84eae695af38bcafa3ed6950294acf14717e8d",
+      "PC-LOCAL": "cf2a3d5cde0583dbd4a6fe8730c302d1fb6b11983cd1db836f0ac7f0256856bb",
+      "PC-ORDER": "dadc35080cb935a87f2d72d4df6ad1a415801adcead79c7b443d4c8d7cc2de4d",
+      "PC-ORDERFALSE": "1b4eae423c2d42366b3794ca0e62cb90b98db5991e9d383151bb204e1d658f9a",
+      "PC-POLICY": "334897ce4c4b14838a97f1adc3363d8c118608b027e932eabb32ca715db9c213",
+      "PC-PORT2": "340061536bab335797852d6aebb1c38773d6ed56591c669a2a5b50fe8ce4fb2e",
+      "PC-POT": "2a96cf924b6cdba720ad10527f0e2ca51751a77a346577b876a9aa168b69c027",
+      "RES-01": "3a53e3cca3e00f799eedd06fc4d1cf0bd4b4f8c0949c557f3f6d6395117113c1",
+      "RES-02": "b0a8ff508384c00f71851010ea9cf7556dc4232568b6ab572555cd13757f7d96",
+      "SAT-01": "f2eb77fd849935bf8562f6ce3a8722468d0dcc638e5570ddbbeede8b29bff436",
+      "SAT-02": "9ae039713aaa90756ca00823bab0c46276587ead05d4bbc1d070f54a295f1b06",
+      "SAT-04": "992cf9d9f97ea5da7cd92c267919dfe99044b7f706bd43a33d2d0a08b5191ac7",
+      "SAT-06": "920137e5101d14639f7185ce4d8d55c3b8b614fa27cdc9c7de556b0aaeb3291d",
+      "SAT-07": "078bdebb1c815dcb1be924b9637422d03463edcea4aa6a3506bc4e037ec8b42d",
+      "SAT-ALG": "e1dab8facc2693081c8d2bac95c1c175fa78d39b8987fdb560af0677e0c477df",
+      "SAT-MONOTONE": "db70b5e354c28cccb65b58c1bf97a417c98b3341d30daeda8423e5fc65ddeab8"
+    }
+  },
+  {
+    "agent": "A09",
+    "path": "formal/verification/hybrid-review.md",
+    "sha256": "1cc148cc732d5838b03b7ec70faf9b5296b12dc9c295dc27e6c44fecd842657f",
+    "claims": [
+      "SAT-04"
+    ],
+    "bases": {
+      "SAT-04": "839019b83de4e6d019fb5f897ff79ab3ead07e3599e7852198c74dc1a576405e"
+    },
+    "subjects": {
+      "SAT-04": "992cf9d9f97ea5da7cd92c267919dfe99044b7f706bd43a33d2d0a08b5191ac7"
+    }
+  },
+  {
+    "agent": "A10",
+    "path": "reviews/10-arm.md",
+    "sha256": "9612f140fc8b158ec3208e59c39d64d07d4fc33449fb50452dabe6da1356ad4e",
+    "claims": [
+      "SAT-06"
+    ],
+    "bases": {
+      "SAT-06": "f7f09816d3afa24cf4652d3f0d4d9c9b4cf232e5a490189802fc619b2a3b0fe4"
+    },
+    "subjects": {
+      "SAT-06": "920137e5101d14639f7185ce4d8d55c3b8b614fa27cdc9c7de556b0aaeb3291d"
+    }
+  },
+  {
+    "agent": "A10",
+    "path": "reviews/10-blind.md",
+    "sha256": "a59a1988c89bd55de6c2d456f16d40f93a4db64811e862e41c0fceab0c10c258",
+    "claims": [
+      "PC-MIN"
+    ],
+    "bases": {
+      "PC-MIN": "ba255c5beb46af1151c962762605bf73dfc5c683e38a15ab1a8c5e18a22ffc1f"
+    },
+    "subjects": {
+      "PC-MIN": "f36fa5f2e694ea30bbf3b99bb901df0d036cf56246711b407fa1d727ae092fcb"
+    }
+  },
+  {
+    "agent": "A10",
+    "path": "reviews/10-stage2.md",
+    "sha256": "2f38d71c944cffc337935a3b48c9da1a76190a240729f96654ee5cc34ec0a614",
+    "claims": [
+      "F-COMPLETE",
+      "F-EQ",
+      "F-HYBRID",
+      "F-RED",
+      "F-RES",
+      "PC-LOCAL",
+      "PC-PORT2",
+      "PC-POT",
+      "SAT-01",
+      "SAT-02",
+      "SAT-03",
+      "SAT-04",
+      "SAT-ALG"
+    ],
+    "bases": {
+      "F-COMPLETE": "9f758bdadc680737e5ac730334800f81b6d2eb889d6f42174feddd8a8fd65ffb",
+      "F-EQ": "8612125c86daf7f2224b41be16318af25f35431ba279f8852f2ddcc806f85fcc",
+      "F-HYBRID": "69929bf963724ea9a481f6904c6e7cceed18858d5e5d7b0ac9084cfab29afb4b",
+      "F-RED": "5c350f7e0ecc6cd22cd56f9e45a795d2f54b631d4c217c53146762c2b3dabd4f",
+      "F-RES": "47c7530d83410f7c9568af73986b7868b30cf568b8200c4c1c473e92e21bf166",
+      "PC-LOCAL": "e849de3ca1381d4eb50beb6c3949bcdbf740093a480fc047e6bafbdec18a7a0c",
+      "PC-PORT2": "61ca449224a23d0c19e3b0055009b8ad8890a5022d72840b7b0363a5cde160c6",
+      "PC-POT": "3f64fccd061698f862506985734d2688d458bfa68b3ab7f5caed097170558f05",
+      "SAT-01": "18e4d241ee8ccabd27322591b2feee123f0edf4ad4ea6dfebe633e5f64463545",
+      "SAT-02": "68ca6ffac5b5dd1f13bea79c1a322807501e64443c16e31a7ae73461e96bed05",
+      "SAT-03": "fd57d72a16d8f92e7afb7e122e3790b5657a751a41ee54a9b757de36307a1a6b",
+      "SAT-04": "839019b83de4e6d019fb5f897ff79ab3ead07e3599e7852198c74dc1a576405e",
+      "SAT-ALG": "18e4d241ee8ccabd27322591b2feee123f0edf4ad4ea6dfebe633e5f64463545"
+    },
+    "subjects": {
+      "F-COMPLETE": "6e26e9c5414d314cf082c896fe87a5b8173bc27c3e921c6f4ac639daf45b21ac",
+      "F-EQ": "629940e949af14c7dd72d63d8bfe378cbf1b63006f7aac7e143d3a2833530702",
+      "F-HYBRID": "de450cb7d0491a0de28ab0ba71a676ae4d992c5c4575bc3da504ab8da1b58cc4",
+      "F-RED": "cec83f50eaeae3261899e81d1ed158f8294d5d36a40ef94b308dd4e45fbca987",
+      "F-RES": "84f99284e02cc5c51e630e721cce4aa92e19424cf45bf39b363a8d45ec909cb5",
+      "PC-LOCAL": "cf2a3d5cde0583dbd4a6fe8730c302d1fb6b11983cd1db836f0ac7f0256856bb",
+      "PC-PORT2": "340061536bab335797852d6aebb1c38773d6ed56591c669a2a5b50fe8ce4fb2e",
+      "PC-POT": "2a96cf924b6cdba720ad10527f0e2ca51751a77a346577b876a9aa168b69c027",
+      "SAT-01": "f2eb77fd849935bf8562f6ce3a8722468d0dcc638e5570ddbbeede8b29bff436",
+      "SAT-02": "9ae039713aaa90756ca00823bab0c46276587ead05d4bbc1d070f54a295f1b06",
+      "SAT-03": "a3e701072fdfa0dc14aa79d6799d2aa3d3cabb2d56c020401e2bd4a0bd92f831",
+      "SAT-04": "992cf9d9f97ea5da7cd92c267919dfe99044b7f706bd43a33d2d0a08b5191ac7",
+      "SAT-ALG": "e1dab8facc2693081c8d2bac95c1c175fa78d39b8987fdb560af0677e0c477df"
+    }
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "graphs": [
+    {"n":2,"weakly_connected":3,"peak_nonempty":3,"maximizers":2,"in_star_maximizers":2},
+    {"n":3,"weakly_connected":54,"peak_nonempty":5,"maximizers":6,"in_star_maximizers":3},
+    {"n":4,"weakly_connected":3834,"peak_nonempty":12,"maximizers":4,"in_star_maximizers":4},
+    {"n":5,"weakly_connected":1027080,"peak_nonempty":27,"maximizers":5,"in_star_maximizers":5}
+  ]
+}

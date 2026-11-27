@@ -1,0 +1,132 @@
+{
+  "benchmarks": [
+    {
+      "core_operations": {
+        "active_vertices": 32,
+        "adjacency_entries_read": 64,
+        "certificate_tree_edges": 0,
+        "roots_started": 1,
+        "vertices_dequeued": 32
+      },
+      "edges": 32,
+      "encoded_bits": 374,
+      "median_wall_ns": 46770,
+      "peak_python_bytes_excluding_prebuilt_input": 4104,
+      "sign_xor": 0,
+      "vertices": 32
+    },
+    {
+      "core_operations": {
+        "active_vertices": 32,
+        "adjacency_entries_read": 61,
+        "certificate_tree_edges": 31,
+        "roots_started": 1,
+        "vertices_dequeued": 31
+      },
+      "edges": 32,
+      "encoded_bits": 374,
+      "median_wall_ns": 43235,
+      "peak_python_bytes_excluding_prebuilt_input": 4368,
+      "sign_xor": 1,
+      "vertices": 32
+    },
+    {
+      "core_operations": {
+        "active_vertices": 128,
+        "adjacency_entries_read": 256,
+        "certificate_tree_edges": 0,
+        "roots_started": 1,
+        "vertices_dequeued": 128
+      },
+      "edges": 128,
+      "encoded_bits": 1950,
+      "median_wall_ns": 174553,
+      "peak_python_bytes_excluding_prebuilt_input": 15960,
+      "sign_xor": 0,
+      "vertices": 128
+    },
+    {
+      "core_operations": {
+        "active_vertices": 128,
+        "adjacency_entries_read": 253,
+        "certificate_tree_edges": 127,
+        "roots_started": 1,
+        "vertices_dequeued": 127
+      },
+      "edges": 128,
+      "encoded_bits": 1950,
+      "median_wall_ns": 162175,
+      "peak_python_bytes_excluding_prebuilt_input": 18072,
+      "sign_xor": 1,
+      "vertices": 128
+    },
+    {
+      "core_operations": {
+        "active_vertices": 512,
+        "adjacency_entries_read": 1024,
+        "certificate_tree_edges": 0,
+        "roots_started": 1,
+        "vertices_dequeued": 512
+      },
+      "edges": 512,
+      "encoded_bits": 9766,
+      "median_wall_ns": 1251057,
+      "peak_python_bytes_excluding_prebuilt_input": 93904,
+      "sign_xor": 0,
+      "vertices": 512
+    },
+    {
+      "core_operations": {
+        "active_vertices": 512,
+        "adjacency_entries_read": 1021,
+        "certificate_tree_edges": 511,
+        "roots_started": 1,
+        "vertices_dequeued": 511
+      },
+      "edges": 512,
+      "encoded_bits": 9766,
+      "median_wall_ns": 1221863,
+      "peak_python_bytes_excluding_prebuilt_input": 101180,
+      "sign_xor": 1,
+      "vertices": 512
+    },
+    {
+      "core_operations": {
+        "active_vertices": 2048,
+        "adjacency_entries_read": 4096,
+        "certificate_tree_edges": 0,
+        "roots_started": 1,
+        "vertices_dequeued": 2048
+      },
+      "edges": 2048,
+      "encoded_bits": 47150,
+      "median_wall_ns": 5334948,
+      "peak_python_bytes_excluding_prebuilt_input": 639576,
+      "sign_xor": 0,
+      "vertices": 2048
+    },
+    {
+      "core_operations": {
+        "active_vertices": 2048,
+        "adjacency_entries_read": 4093,
+        "certificate_tree_edges": 2047,
+        "roots_started": 1,
+        "vertices_dequeued": 2047
+      },
+      "edges": 2048,
+      "encoded_bits": 47150,
+      "median_wall_ns": 3193036,
+      "peak_python_bytes_excluding_prebuilt_input": 665484,
+      "sign_xor": 1,
+      "vertices": 2048
+    }
+  ],
+  "clock": "perf_counter_ns; seven samples after one warm-up, tracing disabled; no I/O",
+  "memory": "tracemalloc separately; includes returned result, excludes preallocated input and non-Python allocations",
+  "platform": [
+    "Linux",
+    "x86_64"
+  ],
+  "protocol": "PC-v1",
+  "python": "3.12.14"
+}

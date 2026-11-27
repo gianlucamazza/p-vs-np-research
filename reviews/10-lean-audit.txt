@@ -1,0 +1,3 @@
+'IndependentAudit.distinguish' does not depend on any axioms
+'IndependentAudit.composeAnswers' does not depend on any axioms
+'IndependentAudit.inconsistentTriangle' does not depend on any axioms

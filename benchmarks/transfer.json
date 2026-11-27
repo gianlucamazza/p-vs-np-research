@@ -1,0 +1,41 @@
+{
+  "claim": "PC-TRACE",
+  "rows": [
+    {
+      "vertices": 3,
+      "signings": 8,
+      "trace_0": 4,
+      "trace_2": 4
+    },
+    {
+      "vertices": 4,
+      "signings": 16,
+      "trace_0": 8,
+      "trace_2": 8
+    },
+    {
+      "vertices": 5,
+      "signings": 32,
+      "trace_0": 16,
+      "trace_2": 16
+    },
+    {
+      "vertices": 6,
+      "signings": 64,
+      "trace_0": 32,
+      "trace_2": 32
+    },
+    {
+      "vertices": 7,
+      "signings": 128,
+      "trace_0": 64,
+      "trace_2": 64
+    },
+    {
+      "vertices": 8,
+      "signings": 256,
+      "trace_0": 128,
+      "trace_2": 128
+    }
+  ]
+}

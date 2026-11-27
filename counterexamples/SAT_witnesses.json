@@ -1,0 +1,11 @@
+{
+  "ids": ["SAT-CE-01", "SAT-CE-02", "SAT-CE-03", "SAT-CE-04"],
+  "equality_tables_y_in_mask_order": [[1,0,0,0], [0,1,0,0], [0,0,1,0], [0,0,0,1]],
+  "hybrid_small_nonzero": [3,5],
+  "cases": [
+    {"id":"SAT-CE-01", "false_statement":"The middle cut of m equality pairs has at most m+1 semantic residuals.", "witness":"m=2, all x first, four distinct rows in the matrix above.", "minimality":"For m=0,1 the width is 1,2 respectively. Minimal in this indexed family."},
+    {"id":"SAT-CE-02", "false_statement":"A histogram of signed clause lengths (without variable identities) identifies the residual function of equality pairs.","witness":"At m=2 the prefixes with masks 1 and 2 both yield one positive and one negative unit. Suffix mask 1 is accepted only in the former case.","minimality":"m=0 has one row. At m=1 the two rows contain opposite signs. Minimal m at the all-x cut of this family."},
+    {"id":"SAT-CE-03", "false_statement":"The 2^n-n upper bound for matched-implication parity residuals holds for all n>=2.","witness":"n=2; off-diagonal arc 1->0, rows [1,3], three nonempty Boolean rows, exceeding two.","minimality":"Smallest order admitted by the false claim."},
+    {"id":"SAT-CE-04", "false_statement":"Only an in-star achieves the maximum for n=3.","witness":"n=3; arcs 0->1 and 0->2, rows [7,2,4], five nonempty residuals, equal to 2^3-3.","minimality":"Smallest n at which the sharp 2^n-n statement is asserted."}
+  ]
+}

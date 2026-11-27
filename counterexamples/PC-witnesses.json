@@ -1,0 +1,586 @@
+{
+  "bounded_local_rule": [
+    {
+      "k": 0,
+      "n": 3,
+      "satisfiable_subsets_checked": 1,
+      "signs_in_cycle_order": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "k": 1,
+      "n": 3,
+      "satisfiable_subsets_checked": 4,
+      "signs_in_cycle_order": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "k": 2,
+      "n": 3,
+      "satisfiable_subsets_checked": 7,
+      "signs_in_cycle_order": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "k": 3,
+      "n": 4,
+      "satisfiable_subsets_checked": 15,
+      "signs_in_cycle_order": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "k": 4,
+      "n": 5,
+      "satisfiable_subsets_checked": 31,
+      "signs_in_cycle_order": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "k": 5,
+      "n": 6,
+      "satisfiable_subsets_checked": 63,
+      "signs_in_cycle_order": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "k": 6,
+      "n": 7,
+      "satisfiable_subsets_checked": 127,
+      "signs_in_cycle_order": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "k": 7,
+      "n": 8,
+      "satisfiable_subsets_checked": 255,
+      "signs_in_cycle_order": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "protocol": "PC-v1",
+  "triangle_portfolio_single_tree": {
+    "all_spanning_trees": 54,
+    "cycle_rank": 4,
+    "edges_in_id_order": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "example": {
+      "shorter_negative_triangle_edge_ids": [
+        4,
+        6,
+        7
+      ],
+      "spanning_tree_edge_ids": [
+        0,
+        1,
+        2,
+        3,
+        6
+      ],
+      "unique_negative_edge_id": 7
+    },
+    "one_tree_triangle_rank_histogram": {
+      "2": 30,
+      "3": 24
+    },
+    "smaller_connected_triangle_generated_search": [
+      {
+        "all_labelled_graphs": 1,
+        "eligible_with_positive_cycle_rank": 0,
+        "vertices": 1
+      },
+      {
+        "all_labelled_graphs": 2,
+        "eligible_with_positive_cycle_rank": 0,
+        "vertices": 2
+      },
+      {
+        "all_labelled_graphs": 8,
+        "eligible_with_positive_cycle_rank": 1,
+        "vertices": 3
+      },
+      {
+        "all_labelled_graphs": 64,
+        "eligible_with_positive_cycle_rank": 19,
+        "vertices": 4
+      },
+      {
+        "all_labelled_graphs": 1024,
+        "eligible_with_positive_cycle_rank": 431,
+        "vertices": 5
+      }
+    ],
+    "two_tree_witness_masks": [
+      79,
+      433
+    ],
+    "vertices": 6
+  },
+  "two_increasing_trees": {
+    "base": "K4",
+    "cycle_rank": 83,
+    "edges": 126,
+    "full_ternary_depth": 4,
+    "parents_by_insertion": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        0,
+        1,
+        5
+      ],
+      [
+        0,
+        4,
+        5
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        0,
+        2,
+        6
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        2,
+        4,
+        6
+      ],
+      [
+        1,
+        2,
+        7
+      ],
+      [
+        1,
+        4,
+        7
+      ],
+      [
+        2,
+        4,
+        7
+      ],
+      [
+        0,
+        1,
+        8
+      ],
+      [
+        0,
+        5,
+        8
+      ],
+      [
+        1,
+        5,
+        8
+      ],
+      [
+        0,
+        4,
+        9
+      ],
+      [
+        0,
+        5,
+        9
+      ],
+      [
+        4,
+        5,
+        9
+      ],
+      [
+        1,
+        4,
+        10
+      ],
+      [
+        1,
+        5,
+        10
+      ],
+      [
+        4,
+        5,
+        10
+      ],
+      [
+        0,
+        2,
+        11
+      ],
+      [
+        0,
+        6,
+        11
+      ],
+      [
+        2,
+        6,
+        11
+      ],
+      [
+        0,
+        4,
+        12
+      ],
+      [
+        0,
+        6,
+        12
+      ],
+      [
+        4,
+        6,
+        12
+      ],
+      [
+        2,
+        4,
+        13
+      ],
+      [
+        2,
+        6,
+        13
+      ],
+      [
+        4,
+        6,
+        13
+      ],
+      [
+        1,
+        2,
+        14
+      ],
+      [
+        1,
+        7,
+        14
+      ],
+      [
+        2,
+        7,
+        14
+      ],
+      [
+        1,
+        4,
+        15
+      ],
+      [
+        1,
+        7,
+        15
+      ],
+      [
+        4,
+        7,
+        15
+      ],
+      [
+        2,
+        4,
+        16
+      ],
+      [
+        2,
+        7,
+        16
+      ],
+      [
+        4,
+        7,
+        16
+      ]
+    ],
+    "root_clique": [
+      0,
+      1,
+      2
+    ],
+    "sha256_state_tables_by_depth": [
+      "0324b9284e53dd7945e57153650bf5cf2757aebc961e94256b33707b6996cf8d",
+      "73ac6bb5302639b7a070f669c17446a07ed5ae166299bdbc93b0d8ae0c5958db",
+      "dd2a1daa5fa2099119131d3a38f5f3f031809de758de94aa74c9c33b3c7b3468",
+      "b1f6a6c07c0117a353f93fcf75982244aa5fe8cab44e7c55049cc8898b5550bb",
+      "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    ],
+    "states_by_depth": [
+      49,
+      39,
+      33,
+      9,
+      0
+    ],
+    "vertices": 44
+  },
+  "two_stationary_color_rules": {
+    "first_maximizer_with_failure": {
+      "all_fundamental_triangle_rank": 10,
+      "cycle_rank": 11,
+      "edges_in_id_order": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "final_color": 0,
+      "negative_edge_ids": [
+        14
+      ],
+      "parent_colors_oldest_first": [
+        1,
+        2,
+        3
+      ],
+      "parents_by_insertion": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "profiles_passed": 18,
+      "rules": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          3,
+          2
+        ]
+      ],
+      "tree_masks": [
+        16447,
+        100871
+      ],
+      "vertex_colors": [
+        0,
+        1,
+        2,
+        3,
+        1,
+        2,
+        3,
+        0
+      ]
+    },
+    "histogram_of_profile_pass_counts": {
+      "0": 222,
+      "1": 72,
+      "2": 144,
+      "3": 72,
+      "4": 282,
+      "5": 168,
+      "6": 276,
+      "7": 240,
+      "8": 399,
+      "9": 384,
+      "10": 168,
+      "11": 216,
+      "12": 414,
+      "13": 96,
+      "14": 24,
+      "15": 120,
+      "16": 12,
+      "18": 12
+    },
+    "max_profiles_passed": 18,
+    "profiles_per_pair": 24,
+    "rule_count": 81,
+    "sha256_first_failure_and_signing_per_pair": "cb74e5f5c243158d9c6742919f390a1a1efebb61dfd9ab0259120d01310e0d5d",
+    "unordered_pairs_with_repetition": 3321
+  }
+}

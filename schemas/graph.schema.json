@@ -42,6 +42,14 @@
           "url": {
             "type": "string",
             "pattern": "^https://"
+          },
+          "reference_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^REF-[A-Z0-9-]+$"
+            },
+            "uniqueItems": true
           }
         },
         "required": [

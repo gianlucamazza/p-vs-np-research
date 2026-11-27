@@ -1,0 +1,1861 @@
+{
+  "version": "1.0.0",
+  "cycle": "001",
+  "claims": [
+    {
+      "id": "PNP-EQUAL",
+      "agent": "A00",
+      "version": "1.0.0",
+      "key": "pnp-equal",
+      "statement": "Per tutti i linguaggi binari L, L∈NP implica L∈P.",
+      "type": "Conjecture",
+      "scope": "millennium",
+      "status": "PROPOSED",
+      "definitions": [
+        "DEF-MODEL",
+        "DEF-RED"
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "proof": {
+        "summary": "La completezza di SAT dà un obiettivo equivalente per un algoritmo generale.",
+        "artifacts": [
+          "definitions/problem.md"
+        ]
+      },
+      "obligations": [
+        "Costruire una singola DTM per SAT e provare correttezza e tempo polinomiale nel numero di bit per ogni input."
+      ],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "Un trasferimento per tutte le macchine con oracolo è escluso dai due mondi BGS. Una costruzione completa per SAT deve individuare il passo specifico.",
+        "natural_proofs": "Il programma di ricerca di un algoritmo non fornisce una proprietà ampia e costruttiva contro tutti i circuiti piccoli.",
+        "algebrization": "Una simulazione globale che algebrizzasse nel senso di Aaronson–Wigderson non decide il quesito."
+      },
+      "experiments": [],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [],
+      "references": [
+        "REF-CMI",
+        "REF-COOK-CMI",
+        "REF-COOK71"
+      ]
+    },
+    {
+      "id": "PNP-SEPARATE",
+      "agent": "A03",
+      "version": "1.0.0",
+      "key": "pnp-separate",
+      "statement": "Esiste un linguaggio binario L che appartiene a NP e non appartiene a P.",
+      "type": "Conjecture",
+      "scope": "millennium",
+      "status": "PROPOSED",
+      "definitions": [
+        "DEF-MODEL",
+        "DEF-RED"
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "proof": {
+        "summary": "SAT∉P sarebbe una separazione sufficiente ed equivalente nel modello standard.",
+        "artifacts": [
+          "definitions/problem.md"
+        ]
+      },
+      "obligations": [
+        "Esibire un linguaggio NP e, con i quantificatori corretti, escludere tutti i decider deterministici polinomiali."
+      ],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "Un trasferimento per tutte le macchine con oracolo è escluso dai due mondi BGS. Una costruzione completa per SAT deve individuare il passo specifico.",
+        "natural_proofs": "Il programma di ricerca di un algoritmo non fornisce una proprietà ampia e costruttiva contro tutti i circuiti piccoli.",
+        "algebrization": "Una simulazione globale che algebrizzasse nel senso di Aaronson–Wigderson non decide il quesito."
+      },
+      "experiments": [],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [],
+      "references": [
+        "REF-CMI",
+        "REF-COOK-CMI",
+        "REF-BGS75",
+        "REF-RR97",
+        "REF-AW09"
+      ]
+    },
+    {
+      "id": "F-MODEL",
+      "agent": "A09",
+      "version": "1.0.0",
+      "key": "f-model",
+      "statement": "Nel modello locale: i rami fino al tempo t usano solo t bit, l’arresto è stabile, la posizione assoluta e il numero di bit emessi non superano il tempo.",
+      "type": "Theorem",
+      "scope": "model",
+      "status": "FORMALLY_VERIFIED",
+      "definitions": [
+        "DEF-MODEL"
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "proof": {
+        "summary": "Induzione sul numero di tick, due stati finali assorbenti, spostamento ed emissione di al più una unità per passo.",
+        "artifacts": [
+          "formal/lean/PvsNP/Machines.lean",
+          "formal/lean/PvsNP/Resources.lean"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "Queste inclusioni, regole o implicazioni condizionali ammettono dimostrazioni di base. Non distinguono i mondi di BGS.",
+        "natural_proofs": "Nessuna misura di densità sulle tavole di verità o proprietà contro circuiti generali è assunta.",
+        "algebrization": "L’enunciato non richiede alcuna separazione o inclusione aperta nel modello degli oracoli algebrici."
+      },
+      "experiments": [],
+      "formal": {
+        "status": "kernel",
+        "declarations": [
+          "PvsNP.prefix_local",
+          "PvsNP.finite_branch_iff",
+          "PvsNP.output_step_bound",
+          "PvsNP.output_length_le_time",
+          "PvsNP.head_step_bound",
+          "PvsNP.head_distance_le_time",
+          "PvsNP.halted_tick",
+          "PvsNP.halted_run_stable"
+        ],
+        "evidence": [
+          "formal/verification/results.json"
+        ]
+      },
+      "reviews": [],
+      "references": [
+        "REF-COOK-CMI",
+        "REF-AB09"
+      ]
+    },
+    {
+      "id": "F-CLASS",
+      "agent": "A09",
+      "version": "1.0.0",
+      "key": "f-class",
+      "statement": "Nel modello definito, P⊆NP, P⊆PSPACE e P⊆EXP.",
+      "type": "Theorem",
+      "scope": "model",
+      "status": "FORMALLY_VERIFIED",
+      "definitions": [
+        "DEF-MODEL"
+      ],
+      "assumptions": [],
+      "dependencies": [
+        "F-MODEL"
+      ],
+      "proof": {
+        "summary": "La NTM ignora la scelta; per lo spazio si usa la distanza della testina, per EXP un clock maggiorante e la stabilità dell’arresto.",
+        "artifacts": [
+          "formal/lean/PvsNP/Machines.lean",
+          "formal/lean/PvsNP/Resources.lean"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "Queste inclusioni, regole o implicazioni condizionali ammettono dimostrazioni di base. Non distinguono i mondi di BGS.",
+        "natural_proofs": "Nessuna misura di densità sulle tavole di verità o proprietà contro circuiti generali è assunta.",
+        "algebrization": "L’enunciato non richiede alcuna separazione o inclusione aperta nel modello degli oracoli algebrici."
+      },
+      "experiments": [],
+      "formal": {
+        "status": "kernel",
+        "declarations": [
+          "PvsNP.liftDet_run",
+          "PvsNP.p_subset_np",
+          "PvsNP.p_subset_pspace",
+          "PvsNP.p_subset_exp"
+        ],
+        "evidence": [
+          "formal/verification/results.json"
+        ]
+      },
+      "reviews": [],
+      "references": [
+        "REF-COOK-CMI",
+        "REF-AB09"
+      ]
+    },
+    {
+      "id": "F-RED",
+      "agent": "A09",
+      "version": "1.0.0",
+      "key": "f-red",
+      "statement": "Una trasduzione many-one e un decider polinomiali in cascata rispettano equivalenza, terminazione e un unico maggiorante polinomiale comprensivo della copia.",
+      "type": "Theorem",
+      "scope": "transfer",
+      "status": "FORMALLY_VERIFIED",
+      "definitions": [
+        "DEF-MODEL",
+        "DEF-RED"
+      ],
+      "assumptions": [],
+      "dependencies": [
+        "F-MODEL"
+      ],
+      "proof": {
+        "summary": "La lunghezza di uscita è limitata dal clock del trasduttore; sequenceClock maggiora entrambi i tempi e la copia.",
+        "artifacts": [
+          "formal/lean/PvsNP/Reductions.lean"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "Queste inclusioni, regole o implicazioni condizionali ammettono dimostrazioni di base. Non distinguono i mondi di BGS.",
+        "natural_proofs": "Nessuna misura di densità sulle tavole di verità o proprietà contro circuiti generali è assunta.",
+        "algebrization": "L’enunciato non richiede alcuna separazione o inclusione aperta nel modello degli oracoli algebrici."
+      },
+      "experiments": [],
+      "formal": {
+        "status": "kernel",
+        "declarations": [
+          "PvsNP.polyComputes_length",
+          "PvsNP.sequence_bound",
+          "PvsNP.reduction_pipeline"
+        ],
+        "evidence": [
+          "formal/verification/results.json"
+        ]
+      },
+      "reviews": [
+        {
+          "agent": "A10",
+          "path": "reviews/10-stage2.md"
+        }
+      ],
+      "references": [
+        "REF-COOK-CMI",
+        "REF-AB09"
+      ]
+    },
+    {
+      "id": "F-COMPLETE",
+      "agent": "A09",
+      "version": "1.0.0",
+      "key": "f-complete",
+      "statement": "Per un linguaggio K completo e assumendo ReductionClosure per la singola macchina locale, PEqualsNP ↔ InP K.",
+      "type": "Theorem",
+      "scope": "equivalent",
+      "status": "CONDITIONAL",
+      "definitions": [
+        "DEF-MODEL",
+        "DEF-RED"
+      ],
+      "assumptions": [
+        "ASM-CLOSURE",
+        "ASM-COMPLETE"
+      ],
+      "dependencies": [
+        "F-CLASS"
+      ],
+      "proof": {
+        "summary": "Le riduzioni da ogni linguaggio di NP trasferiscono il decider di K tramite l’ipotesi esplicita di chiusura.",
+        "artifacts": [
+          "formal/lean/PvsNP/Machines.lean"
+        ]
+      },
+      "obligations": [
+        "Costruire il compilatore sulla DTM locale e istanziare K con una codifica documentata di SAT per il corollario concreto."
+      ],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "Queste inclusioni, regole o implicazioni condizionali ammettono dimostrazioni di base. Non distinguono i mondi di BGS.",
+        "natural_proofs": "Nessuna misura di densità sulle tavole di verità o proprietà contro circuiti generali è assunta.",
+        "algebrization": "L’enunciato non richiede alcuna separazione o inclusione aperta nel modello degli oracoli algebrici."
+      },
+      "experiments": [],
+      "formal": {
+        "status": "kernel",
+        "declarations": [
+          "PvsNP.complete_criterion"
+        ],
+        "evidence": [
+          "formal/verification/results.json"
+        ]
+      },
+      "reviews": [
+        {
+          "agent": "A10",
+          "path": "reviews/10-stage2.md"
+        }
+      ],
+      "references": [
+        "REF-COOK-CMI",
+        "REF-AB09"
+      ]
+    },
+    {
+      "id": "F-EQ",
+      "agent": "A09",
+      "version": "1.0.0",
+      "key": "f-eq",
+      "statement": "Un encoder deterministico esatto per l’uguaglianza di due blocchi di m bit raggiunge esattamente 2^m stati al taglio; anche ogni streaming deterministico esatto ha almeno 2^m stati disponibili.",
+      "type": "Theorem",
+      "scope": "restricted",
+      "status": "FORMALLY_VERIFIED",
+      "definitions": [
+        "DEF-CUT",
+        "DEF-SAT"
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "proof": {
+        "summary": "Il suffisso uguale al primo prefisso distingue due prefissi diversi. Si conta l’immagine dell’encoder iniettivo e si usa il fold su due liste.",
+        "artifacts": [
+          "formal/lean/PvsNP/Equality.lean"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "La dimostrazione conta stati a uno specifico taglio e non quantifica sulle macchine con oracolo.",
+        "natural_proofs": "La proprietà è circoscritta a una famiglia di rappresentazioni; manca una proprietà utile contro tutti i circuiti polinomiali.",
+        "algebrization": "L’enumerazione di prefissi o il rango su F₂ non è una simulazione tra classi con oracolo esteso."
+      },
+      "experiments": [],
+      "formal": {
+        "status": "kernel",
+        "declarations": [
+          "PvsNP.eqClauses_iff",
+          "PvsNP.equality_injective",
+          "PvsNP.equality_width",
+          "PvsNP.equality_reachable",
+          "PvsNP.equality_tight",
+          "PvsNP.stream_equality_width"
+        ],
+        "evidence": [
+          "formal/verification/results.json"
+        ]
+      },
+      "reviews": [
+        {
+          "agent": "A10",
+          "path": "reviews/10-stage2.md"
+        }
+      ],
+      "references": [
+        "REF-BRY86",
+        "REF-KN97"
+      ]
+    },
+    {
+      "id": "F-HYBRID",
+      "agent": "A00",
+      "version": "1.0.0",
+      "key": "f-hybrid",
+      "statement": "Nella relazione ibrida, il complemento traduce supporti in buchi. Un singolo buco bersaglio dall’esterno dà residuo vuoto; due buchi con un arco entrante danno il solo suffisso pieno, come il prefisso pieno.",
+      "type": "Lemma",
+      "scope": "restricted",
+      "status": "FORMALLY_VERIFIED",
+      "definitions": [
+        "DEF-HYB",
+        "DEF-CUT"
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "proof": {
+        "summary": "La parità dei complementi coincide. L’arco e le diagonali lasciano al più un buco permesso nel suffisso; la parità ne determina il numero.",
+        "artifacts": [
+          "formal/lean/PvsNP/Hybrid.lean"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "La dimostrazione conta stati a uno specifico taglio e non quantifica sulle macchine con oracolo.",
+        "natural_proofs": "La proprietà è circoscritta a una famiglia di rappresentazioni; manca una proprietà utile contro tutti i circuiti polinomiali.",
+        "algebrization": "L’enumerazione di prefissi o il rango su F₂ non è una simulazione tra classi con oracolo esteso."
+      },
+      "experiments": [],
+      "formal": {
+        "status": "kernel",
+        "declarations": [
+          "PvsNP.Hybrid.holes_iff",
+          "PvsNP.Hybrid.no_holes",
+          "PvsNP.Hybrid.singleton_dead",
+          "PvsNP.Hybrid.pair_forces_full"
+        ],
+        "evidence": [
+          "formal/verification/results.json"
+        ]
+      },
+      "reviews": [
+        {
+          "agent": "A10",
+          "path": "reviews/10-stage2.md"
+        }
+      ],
+      "references": [
+        "REF-BRY86",
+        "REF-BTV11",
+        "REF-KAS08"
+      ]
+    },
+    {
+      "id": "F-RES",
+      "agent": "A00",
+      "version": "1.0.0",
+      "key": "f-res",
+      "statement": "Nel calcolo Lean sulle clausole finite, i modelli delle premesse soddisfano ogni clausola derivata. Derivare la clausola vuota esclude ogni modello.",
+      "type": "Theorem",
+      "scope": "restricted",
+      "status": "FORMALLY_VERIFIED",
+      "definitions": [
+        "DEF-RES"
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "proof": {
+        "summary": "Induzione sulla derivazione e casi sul booleano del pivot.",
+        "artifacts": [
+          "formal/lean/PvsNP/Resolution.lean"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "La ricerca verifica una derivazione in un sistema fissato e non una separazione di classi relativizzate.",
+        "natural_proofs": "Una confutazione corta o un censimento finito non costruisce una proprietà utile contro tutti i circuiti polinomiali.",
+        "algebrization": "Le derivazioni non stabiliscono l’inclusione o la separazione delle classi con oracoli estesi."
+      },
+      "experiments": [],
+      "formal": {
+        "status": "kernel",
+        "declarations": [
+          "PvsNP.Resolution.derivation_sound",
+          "PvsNP.Resolution.empty_refutation"
+        ],
+        "evidence": [
+          "formal/verification/results.json"
+        ]
+      },
+      "reviews": [
+        {
+          "agent": "A10",
+          "path": "reviews/10-stage2.md"
+        }
+      ],
+      "references": [
+        "REF-CR79",
+        "REF-BSW01"
+      ]
+    },
+    {
+      "id": "SAT-ALG",
+      "agent": "A02",
+      "version": "1.0.0",
+      "key": "sat-alg",
+      "statement": "Il solver a maschere decide ogni CNF con ordine esplicito; al taglio di w clausole attraversanti memorizza al più 2^w+1 maschere.",
+      "type": "Algorithm",
+      "scope": "restricted",
+      "status": "INDEPENDENTLY_AUDITED",
+      "definitions": [
+        "DEF-SAT",
+        "DEF-CUT"
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "proof": {
+        "summary": "Induzione sui prefissi; una clausola completata e falsa va a DEAD, solo le clausole attraversanti variano fra i prefissi vivi.",
+        "artifacts": [
+          "algorithms/SAT_frontier.md"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "La dimostrazione conta stati a uno specifico taglio e non quantifica sulle macchine con oracolo.",
+        "natural_proofs": "La proprietà è circoscritta a una famiglia di rappresentazioni; manca una proprietà utile contro tutti i circuiti polinomiali.",
+        "algebrization": "L’enumerazione di prefissi o il rango su F₂ non è una simulazione tra classi con oracolo esteso."
+      },
+      "experiments": [
+        "experiments/EA_results.json"
+      ],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [
+        {
+          "agent": "A07",
+          "path": "reviews/07-stage2.md"
+        },
+        {
+          "agent": "A10",
+          "path": "reviews/10-stage2.md"
+        }
+      ],
+      "references": [
+        "REF-BRY86",
+        "REF-BS17"
+      ]
+    },
+    {
+      "id": "SAT-01",
+      "agent": "A02",
+      "version": "1.0.0",
+      "key": "sat-01",
+      "statement": "Per m uguaglianze disgiunte il numero di residui a un taglio arbitrario è 2^k+1[c>0], con k coppie attraversanti e c coppie già complete.",
+      "type": "Lemma",
+      "scope": "restricted",
+      "status": "INDEPENDENTLY_AUDITED",
+      "definitions": [
+        "DEF-SAT",
+        "DEF-CUT"
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "proof": {
+        "summary": "Alle k coppie aperte corrispondono obblighi indipendenti sui bit futuri. Compare il residuo falso esattamente quando una coppia in prefisso può essere violata.",
+        "artifacts": [
+          "proofs/SAT_residuals.md"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "La dimostrazione conta stati a uno specifico taglio e non quantifica sulle macchine con oracolo.",
+        "natural_proofs": "La proprietà è circoscritta a una famiglia di rappresentazioni; manca una proprietà utile contro tutti i circuiti polinomiali.",
+        "algebrization": "L’enumerazione di prefissi o il rango su F₂ non è una simulazione tra classi con oracolo esteso."
+      },
+      "experiments": [
+        "experiments/EA_results.json",
+        "reviews/10-enumeration.json"
+      ],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [
+        {
+          "agent": "A07",
+          "path": "reviews/07-stage2.md"
+        },
+        {
+          "agent": "A10",
+          "path": "reviews/10-stage2.md"
+        }
+      ],
+      "references": [
+        "REF-BRY86",
+        "REF-KN97"
+      ]
+    },
+    {
+      "id": "SAT-02",
+      "agent": "A02",
+      "version": "1.0.0",
+      "key": "sat-02",
+      "statement": "Per un sistema affine consistente, al taglio U|V si hanno 2^d residui vivi, d=rank A_U+rank A_V−rank A, e il residuo falso compare se rank A_U>d. Se il sistema è inconsistente esiste il solo residuo falso.",
+      "type": "Lemma",
+      "scope": "restricted",
+      "status": "INDEPENDENTLY_AUDITED",
+      "definitions": [
+        "DEF-CUT",
+        "DEF-AFF"
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "proof": {
+        "summary": "Le fibre compatibili formano un traslato dell’intersezione delle due immagini; il conteggio segue da rango e dimensione.",
+        "artifacts": [
+          "proofs/SAT_residuals.md"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "La dimostrazione conta stati a uno specifico taglio e non quantifica sulle macchine con oracolo.",
+        "natural_proofs": "La proprietà è circoscritta a una famiglia di rappresentazioni; manca una proprietà utile contro tutti i circuiti polinomiali.",
+        "algebrization": "L’enumerazione di prefissi o il rango su F₂ non è una simulazione tra classi con oracolo esteso."
+      },
+      "experiments": [
+        "experiments/EA_results.json",
+        "reviews/10-enumeration.json"
+      ],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [
+        {
+          "agent": "A07",
+          "path": "reviews/07-stage2.md"
+        },
+        {
+          "agent": "A10",
+          "path": "reviews/10-stage2.md"
+        }
+      ],
+      "references": [
+        "REF-KAS08"
+      ]
+    },
+    {
+      "id": "SAT-03",
+      "agent": "A02",
+      "version": "1.0.0",
+      "key": "sat-03",
+      "statement": "Per sole implicazioni bipartite x_i→y_j il numero di residui vivi è il numero di unioni di vicinati distinti sul lato y.",
+      "type": "Lemma",
+      "scope": "restricted",
+      "status": "INDEPENDENTLY_AUDITED",
+      "definitions": [
+        "DEF-CUT"
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "proof": {
+        "summary": "La famiglia di completamenti è l’insieme dei sovrainsiemi dell’unione dei vicinati; il minimo ne recupera l’unione.",
+        "artifacts": [
+          "proofs/SAT_residuals.md"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "La dimostrazione conta stati a uno specifico taglio e non quantifica sulle macchine con oracolo.",
+        "natural_proofs": "La proprietà è circoscritta a una famiglia di rappresentazioni; manca una proprietà utile contro tutti i circuiti polinomiali.",
+        "algebrization": "L’enumerazione di prefissi o il rango su F₂ non è una simulazione tra classi con oracolo esteso."
+      },
+      "experiments": [
+        "reviews/10-enumeration.json"
+      ],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [
+        {
+          "agent": "A10",
+          "path": "reviews/10-stage2.md"
+        }
+      ],
+      "references": [
+        "REF-BTV11"
+      ]
+    },
+    {
+      "id": "SAT-04",
+      "agent": "A02",
+      "version": "1.0.0",
+      "key": "sat-04",
+      "statement": "Per n≥3 il massimo dei residui non vuoti K(D), su digrafi semplici senza cappi debolmente connessi con implicazioni diagonali e parità, è 2^n−n. Per n≥4 l’unico massimizzatore a isomorfismo è la stella entrante.",
+      "type": "Lemma",
+      "scope": "restricted",
+      "status": "INDEPENDENTLY_AUDITED",
+      "definitions": [
+        "DEF-HYB",
+        "DEF-CUT"
+      ],
+      "assumptions": [],
+      "dependencies": [
+        "F-HYBRID",
+        "F-HCOUNT"
+      ],
+      "proof": {
+        "summary": "Si contano prefissi morti e prefissi distinti che forzano il suffisso pieno; la stella entrante realizza il bound e due bersagli distinti rendono il conto strettamente inferiore per n≥4.",
+        "artifacts": [
+          "proofs/SAT_hybrid.md",
+          "formal/lean/PvsNP/HybridStar.lean"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "La dimostrazione conta stati a uno specifico taglio e non quantifica sulle macchine con oracolo.",
+        "natural_proofs": "La proprietà è circoscritta a una famiglia di rappresentazioni; manca una proprietà utile contro tutti i circuiti polinomiali.",
+        "algebrization": "L’enumerazione di prefissi o il rango su F₂ non è una simulazione tra classi con oracolo esteso."
+      },
+      "experiments": [
+        "experiments/EA_results.json",
+        "reviews/10-extremal.json"
+      ],
+      "formal": {
+        "status": "kernel",
+        "declarations": [
+          "PvsNP.Hybrid.exact_maximum",
+          "PvsNP.Hybrid.loopless_equality_iff",
+          "PvsNP.Hybrid.star_attains",
+          "PvsNP.Hybrid.star_connected",
+          "PvsNP.Hybrid.star_lower"
+        ],
+        "evidence": [
+          "formal/verification/results.json"
+        ]
+      },
+      "reviews": [
+        {
+          "agent": "A07",
+          "path": "reviews/07-stage2.md"
+        },
+        {
+          "agent": "A10",
+          "path": "reviews/10-stage2.md"
+        },
+        {
+          "agent": "A07",
+          "path": "reviews/07-final.md"
+        },
+        {
+          "agent": "A09",
+          "path": "formal/verification/hybrid-review.md"
+        }
+      ],
+      "references": [
+        "REF-BRY86",
+        "REF-BTV11",
+        "REF-KAS08"
+      ]
+    },
+    {
+      "id": "SAT-06",
+      "agent": "A02",
+      "version": "1.0.0",
+      "key": "sat-06",
+      "statement": "Per n≥4 la stella entrante con un braccio suddiviso orientato verso il centro realizza K=3·2^(n−2)−n+2.",
+      "type": "Lemma",
+      "scope": "restricted",
+      "status": "INDEPENDENTLY_AUDITED",
+      "definitions": [
+        "DEF-HYB",
+        "DEF-CUT"
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "proof": {
+        "summary": "Si contano le coppie supporto forzato e parità. I soli accorpamenti finali riguardano un insieme forzato con al più un buco.",
+        "artifacts": [
+          "conjectures/SAT_second_extremum.md"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "La dimostrazione conta stati a uno specifico taglio e non quantifica sulle macchine con oracolo.",
+        "natural_proofs": "La proprietà è circoscritta a una famiglia di rappresentazioni; manca una proprietà utile contro tutti i circuiti polinomiali.",
+        "algebrization": "L’enumerazione di prefissi o il rango su F₂ non è una simulazione tra classi con oracolo esteso."
+      },
+      "experiments": [
+        "experiments/EA_results.json",
+        "experiments/EA_tree_shapes.json"
+      ],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [
+        {
+          "agent": "A10",
+          "path": "reviews/10-arm.md"
+        },
+        {
+          "agent": "A07",
+          "path": "reviews/07-stage2.md"
+        }
+      ],
+      "references": [
+        "REF-BRY86",
+        "REF-BTV11",
+        "REF-KAS08"
+      ]
+    },
+    {
+      "id": "SAT-05",
+      "agent": "A02",
+      "version": "1.0.0",
+      "key": "sat-05",
+      "statement": "Per n≥4, esclusa la stella entrante, il massimo K su ogni orientazione di albero semplice è 3·2^(n−2)−n+2.",
+      "type": "Conjecture",
+      "scope": "restricted",
+      "status": "EXPERIMENTALLY_SUPPORTED",
+      "definitions": [
+        "DEF-HYB",
+        "DEF-CUT"
+      ],
+      "assumptions": [],
+      "dependencies": [
+        "SAT-06"
+      ],
+      "proof": {
+        "summary": "SAT-06 raggiunge il valore per ogni n. Due enumerazioni si sovrappongono fino a n=7; le forme con tutte le orientazioni arrivano a n=10.",
+        "artifacts": [
+          "conjectures/SAT_second_extremum.md"
+        ]
+      },
+      "obligations": [
+        "Provare il maggiorante universale sugli alberi non stellari entranti oppure produrre un albero con valore maggiore."
+      ],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "La dimostrazione conta stati a uno specifico taglio e non quantifica sulle macchine con oracolo.",
+        "natural_proofs": "La proprietà è circoscritta a una famiglia di rappresentazioni; manca una proprietà utile contro tutti i circuiti polinomiali.",
+        "algebrization": "L’enumerazione di prefissi o il rango su F₂ non è una simulazione tra classi con oracolo esteso."
+      },
+      "experiments": [
+        "experiments/EA_tree7.json",
+        "experiments/EA_tree_shapes.json"
+      ],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [],
+      "references": [
+        "REF-BRY86",
+        "REF-BTV11",
+        "REF-KAS08"
+      ]
+    },
+    {
+      "id": "SAT-WIDTHFALSE",
+      "agent": "A02",
+      "version": "1.0.0",
+      "key": "sat-widthfalse",
+      "statement": "Il numero di stati del compilatore esplicito a maschere a ogni taglio è sempre polinomiale nella taglia binaria dell’input per qualsiasi ordine dato.",
+      "type": "Conjecture",
+      "scope": "restricted",
+      "status": "COUNTEREXAMPLE_FOUND",
+      "definitions": [
+        "DEF-SAT",
+        "DEF-CUT"
+      ],
+      "assumptions": [],
+      "dependencies": [
+        "SAT-01"
+      ],
+      "proof": {
+        "summary": "Le uguaglianze con tutte le x per prime hanno 2^m maschere in un input di O(m log(m+1)) bit.",
+        "artifacts": [
+          "proofs/SAT_residuals.md"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [
+        "counterexamples/SAT_witnesses.json"
+      ],
+      "barriers": {
+        "relativization": "La dimostrazione conta stati a uno specifico taglio e non quantifica sulle macchine con oracolo.",
+        "natural_proofs": "La proprietà è circoscritta a una famiglia di rappresentazioni; manca una proprietà utile contro tutti i circuiti polinomiali.",
+        "algebrization": "L’enumerazione di prefissi o il rango su F₂ non è una simulazione tra classi con oracolo esteso."
+      },
+      "experiments": [
+        "experiments/EA_results.json"
+      ],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [],
+      "references": [
+        "REF-BRY86",
+        "REF-BS17"
+      ]
+    },
+    {
+      "id": "GRAPH-01",
+      "agent": "A00",
+      "version": "1.0.0",
+      "key": "graph-01",
+      "statement": "Le tre codifiche CNF di colorabilità, clique e ciclo hamiltoniano su grafi semplici espliciti sono equisoddisfacibili con la rispettiva decisione e di taglia polinomiale.",
+      "type": "Algorithm",
+      "scope": "restricted",
+      "status": "INDEPENDENTLY_AUDITED",
+      "definitions": [
+        "DEF-SAT",
+        "DEF-GRAPH"
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "proof": {
+        "summary": "I letterali veri codificano colori o una permutazione di vertici. I vincoli di distinzione, non-arco e chiusura valgono esattamente sui testimoni richiesti.",
+        "artifacts": [
+          "proofs/resolution-and-graphs.md"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "Un trasferimento per tutte le macchine con oracolo è escluso dai due mondi BGS. Una costruzione completa per SAT deve individuare il passo specifico.",
+        "natural_proofs": "Il programma di ricerca di un algoritmo non fornisce una proprietà ampia e costruttiva contro tutti i circuiti piccoli.",
+        "algebrization": "Una simulazione globale che algebrizzasse nel senso di Aaronson–Wigderson non decide il quesito."
+      },
+      "experiments": [
+        "benchmarks/graph.json"
+      ],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [
+        {
+          "agent": "A07",
+          "path": "reviews/07-stage2.md"
+        }
+      ],
+      "references": [
+        "REF-KARP72",
+        "REF-AB09"
+      ]
+    },
+    {
+      "id": "RES-01",
+      "agent": "A00",
+      "version": "1.0.0",
+      "key": "res-01",
+      "statement": "Fra le 256 formule del vocabolario normalizzato non vuoto di clausole su due variabili, 95 sono SAT, 161 UNSAT, 11 minimali UNSAT e una sola UNSAT senza unità.",
+      "type": "Experiment",
+      "scope": "finite",
+      "status": "INDEPENDENTLY_AUDITED",
+      "definitions": [
+        "DEF-RES",
+        "DEF-SAT"
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "proof": {
+        "summary": "Enumerazione completa contro tavola di verità e controllo di 161 prove; il revisore ricostruisce i conteggi per inclusione-esclusione e coperture.",
+        "artifacts": [
+          "proofs/resolution-and-graphs.md"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "La ricerca verifica una derivazione in un sistema fissato e non una separazione di classi relativizzate.",
+        "natural_proofs": "Una confutazione corta o un censimento finito non costruisce una proprietà utile contro tutti i circuiti polinomiali.",
+        "algebrization": "Le derivazioni non stabiliscono l’inclusione o la separazione delle classi con oracoli estesi."
+      },
+      "experiments": [
+        "benchmarks/resolution.json"
+      ],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [
+        {
+          "agent": "A07",
+          "path": "reviews/07-stage2.md"
+        }
+      ],
+      "references": [
+        "REF-CR79",
+        "REF-BSW01"
+      ]
+    },
+    {
+      "id": "RES-02",
+      "agent": "A00",
+      "version": "1.0.0",
+      "key": "res-02",
+      "statement": "La propagazione unitaria dall’assegnamento vuoto trova un conflitto in ogni 2-CNF insoddisfacibile normalizzata.",
+      "type": "Conjecture",
+      "scope": "restricted",
+      "status": "COUNTEREXAMPLE_FOUND",
+      "definitions": [
+        "DEF-RES",
+        "DEF-SAT"
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "proof": {
+        "summary": "Le quattro clausole con due variabili e tutte le polarità coprono i quattro assegnamenti e non contengono unità.",
+        "artifacts": [
+          "proofs/resolution-and-graphs.md"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [
+        "counterexamples/resolution.md"
+      ],
+      "barriers": {
+        "relativization": "La ricerca verifica una derivazione in un sistema fissato e non una separazione di classi relativizzate.",
+        "natural_proofs": "Una confutazione corta o un censimento finito non costruisce una proprietà utile contro tutti i circuiti polinomiali.",
+        "algebrization": "Le derivazioni non stabiliscono l’inclusione o la separazione delle classi con oracoli estesi."
+      },
+      "experiments": [
+        "benchmarks/resolution.json"
+      ],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [
+        {
+          "agent": "A07",
+          "path": "reviews/07-stage2.md"
+        }
+      ],
+      "references": [
+        "REF-BSW01"
+      ]
+    },
+    {
+      "id": "PC-POT",
+      "agent": "A05",
+      "version": "1.0.0",
+      "key": "pc-pot",
+      "statement": "Un grafo semplice segnato ammette potenziali binari verificanti le differenze sugli archi sse ogni ciclo ha XOR nullo. Se consistente ha 2^c soluzioni, c componenti inclusi gli isolati.",
+      "type": "Theorem",
+      "scope": "restricted",
+      "status": "INDEPENDENTLY_AUDITED",
+      "definitions": [
+        "DEF-PC"
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "proof": {
+        "summary": "Si fissa il potenziale a ogni radice. I valori propagati in una foresta ricoprente verificano le corde oppure forniscono un ciclo fondamentale dispari.",
+        "artifacts": [
+          "proofs/PC-parity.md"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "La proprietà si riferisce alla classe esplicita di grafi e al tipo di accesso locale specificato.",
+        "natural_proofs": "Non si ricava una proprietà costruttiva, grande e utile contro circuiti generali.",
+        "algebrization": "L’uso della parità nel grafo non confronta classi di macchine con estensioni multilineari di un oracolo."
+      },
+      "experiments": [
+        "benchmarks/PC-results.json",
+        "reviews/10-enumeration.json"
+      ],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [
+        {
+          "agent": "A07",
+          "path": "reviews/07-stage2.md"
+        },
+        {
+          "agent": "A10",
+          "path": "reviews/10-stage2.md"
+        }
+      ],
+      "references": [
+        "REF-HK80",
+        "REF-SCH78"
+      ]
+    },
+    {
+      "id": "PC-LOCAL",
+      "agent": "A03",
+      "version": "1.0.0",
+      "key": "pc-local",
+      "statement": "Ogni ciclo semplice con XOR delle etichette dispari è inconsistente mentre ogni sottosistema proprio di equazioni è consistente. L’encoding in 2-CNF è minimale per cancellazione di clausole.",
+      "type": "Lemma",
+      "scope": "restricted",
+      "status": "INDEPENDENTLY_AUDITED",
+      "definitions": [
+        "DEF-PC",
+        "DEF-SAT"
+      ],
+      "assumptions": [],
+      "dependencies": [
+        "PC-POT"
+      ],
+      "proof": {
+        "summary": "La rimozione di un arco apre un cammino. Le sue due soluzioni complementari violano le due diverse clausole originariamente presenti su quell’arco.",
+        "artifacts": [
+          "proofs/PC-parity.md"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "La proprietà si riferisce alla classe esplicita di grafi e al tipo di accesso locale specificato.",
+        "natural_proofs": "Non si ricava una proprietà costruttiva, grande e utile contro circuiti generali.",
+        "algebrization": "L’uso della parità nel grafo non confronta classi di macchine con estensioni multilineari di un oracolo."
+      },
+      "experiments": [
+        "benchmarks/PC-results.json"
+      ],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [
+        {
+          "agent": "A07",
+          "path": "reviews/07-stage2.md"
+        },
+        {
+          "agent": "A10",
+          "path": "reviews/10-stage2.md"
+        }
+      ],
+      "references": [
+        "REF-HK80",
+        "REF-SCH78"
+      ]
+    },
+    {
+      "id": "PC-MIN",
+      "agent": "A08",
+      "version": "1.0.0",
+      "key": "pc-min",
+      "statement": "Per il test che ogni insieme di ≤k equazioni sia indipendentemente soddisfacibile, il primo ciclo semplice falso positivo ha n=max(3,k+1) e segni 00…01, nell’ordine (n,peso,tupla) specificato.",
+      "type": "Lemma",
+      "scope": "restricted",
+      "status": "INDEPENDENTLY_AUDITED",
+      "definitions": [
+        "DEF-PC"
+      ],
+      "assumptions": [],
+      "dependencies": [
+        "PC-LOCAL"
+      ],
+      "proof": {
+        "summary": "Se n≤k il test visita l’intero ciclo; oltre la soglia il ciclo con un solo 1 è inconsistente e passa ogni test. La posizione finale minimizza la tupla.",
+        "artifacts": [
+          "proofs/PC-parity.md"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "La proprietà si riferisce alla classe esplicita di grafi e al tipo di accesso locale specificato.",
+        "natural_proofs": "Non si ricava una proprietà costruttiva, grande e utile contro circuiti generali.",
+        "algebrization": "L’uso della parità nel grafo non confronta classi di macchine con estensioni multilineari di un oracolo."
+      },
+      "experiments": [
+        "benchmarks/PC-results.json"
+      ],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [
+        {
+          "agent": "A10",
+          "path": "reviews/10-blind.md"
+        }
+      ],
+      "references": [
+        "REF-HK80",
+        "REF-SCH78"
+      ]
+    },
+    {
+      "id": "PC-LOCALFALSE",
+      "agent": "A03",
+      "version": "1.0.0",
+      "key": "pc-localfalse",
+      "statement": "Per un k fissato, soddisfacibilità indipendente di tutti i sottosistemi di ≤k equazioni implica soddisfacibilità di qualunque grafo di vincoli XOR binari.",
+      "type": "Conjecture",
+      "scope": "restricted",
+      "status": "COUNTEREXAMPLE_FOUND",
+      "definitions": [
+        "DEF-PC"
+      ],
+      "assumptions": [],
+      "dependencies": [
+        "PC-MIN"
+      ],
+      "proof": {
+        "summary": "Il ciclo semplice dispari di lunghezza maggiore di k supera tutti i test.",
+        "artifacts": [
+          "proofs/PC-parity.md"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [
+        "counterexamples/PC-witnesses.json"
+      ],
+      "barriers": {
+        "relativization": "La proprietà si riferisce alla classe esplicita di grafi e al tipo di accesso locale specificato.",
+        "natural_proofs": "Non si ricava una proprietà costruttiva, grande e utile contro circuiti generali.",
+        "algebrization": "L’uso della parità nel grafo non confronta classi di macchine con estensioni multilineari di un oracolo."
+      },
+      "experiments": [
+        "benchmarks/PC-results.json"
+      ],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [],
+      "references": [
+        "REF-HK80",
+        "REF-SCH78"
+      ]
+    },
+    {
+      "id": "PC-PORT2",
+      "agent": "A05",
+      "version": "1.0.0",
+      "key": "pc-port2",
+      "statement": "Per un 2-tree esistono due alberi ricoprenti fissati prima dei segni le cui famiglie di triangoli fondamentali generano lo spazio ciclico. Sul 3-sun un solo albero non basta per tutti i segni.",
+      "type": "Lemma",
+      "scope": "restricted",
+      "status": "INDEPENDENTLY_AUDITED",
+      "definitions": [
+        "DEF-PC",
+        "DEF-PORT"
+      ],
+      "assumptions": [],
+      "dependencies": [
+        "PC-POT"
+      ],
+      "proof": {
+        "summary": "Estendere gli alberi con un nuovo arco ciascuno mantiene coperti tutti gli archi e rende fondamentale il triangolo aggiunto. Sul 3-sun il triangolo centrale e l’orecchia sull’arco centrale omesso obbligano un ciclo nell’albero.",
+        "artifacts": [
+          "proofs/PC-portfolio.md"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "La proprietà si riferisce alla classe esplicita di grafi e al tipo di accesso locale specificato.",
+        "natural_proofs": "Non si ricava una proprietà costruttiva, grande e utile contro circuiti generali.",
+        "algebrization": "L’uso della parità nel grafo non confronta classi di macchine con estensioni multilineari di un oracolo."
+      },
+      "experiments": [
+        "benchmarks/PC-results.json",
+        "reviews/10-twotrees.json"
+      ],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [
+        {
+          "agent": "A07",
+          "path": "reviews/07-stage2.md"
+        },
+        {
+          "agent": "A10",
+          "path": "reviews/10-stage2.md"
+        }
+      ],
+      "references": [
+        "REF-HK80",
+        "REF-CC95"
+      ]
+    },
+    {
+      "id": "PC-ONE",
+      "agent": "A05",
+      "version": "1.0.0",
+      "key": "pc-one",
+      "statement": "Su ogni 2-tree basta fissare un singolo albero per esporre un ciclo dispari più corto possibile per ogni segnatura incoerente.",
+      "type": "Conjecture",
+      "scope": "restricted",
+      "status": "COUNTEREXAMPLE_FOUND",
+      "definitions": [
+        "DEF-PC",
+        "DEF-PORT"
+      ],
+      "assumptions": [],
+      "dependencies": [
+        "PC-PORT2"
+      ],
+      "proof": {
+        "summary": "Sul 3-sun resta fuori almeno un triangolo della base indipendente. Una segnatura può renderlo l’unico triangolo dispari.",
+        "artifacts": [
+          "proofs/PC-portfolio.md"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [
+        "counterexamples/PC-witnesses.json"
+      ],
+      "barriers": {
+        "relativization": "La proprietà si riferisce alla classe esplicita di grafi e al tipo di accesso locale specificato.",
+        "natural_proofs": "Non si ricava una proprietà costruttiva, grande e utile contro circuiti generali.",
+        "algebrization": "L’uso della parità nel grafo non confronta classi di macchine con estensioni multilineari di un oracolo."
+      },
+      "experiments": [
+        "reviews/10-twotrees.json"
+      ],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [],
+      "references": [
+        "REF-HK80",
+        "REF-CC95"
+      ]
+    },
+    {
+      "id": "PC-PORTK",
+      "agent": "A07",
+      "version": "1.0.0",
+      "key": "pc-portk",
+      "statement": "Per ogni k-tree costruito da K_(k+1) con k≥2, esistono k alberi ricoprenti che rendono fondamentale ogni triangolo in almeno uno di essi.",
+      "type": "Lemma",
+      "scope": "restricted",
+      "status": "INDEPENDENTLY_AUDITED",
+      "definitions": [
+        "DEF-PC",
+        "DEF-PORT"
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "proof": {
+        "summary": "Il colore assente nella clique dei genitori determina i nuovi archi. Nei triangoli ordinati per nascita, due lati si ritrovano nello stesso albero.",
+        "artifacts": [
+          "proofs/07-portfolio.md"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "La proprietà si riferisce alla classe esplicita di grafi e al tipo di accesso locale specificato.",
+        "natural_proofs": "Non si ricava una proprietà costruttiva, grande e utile contro circuiti generali.",
+        "algebrization": "L’uso della parità nel grafo non confronta classi di macchine con estensioni multilineari di un oracolo."
+      },
+      "experiments": [
+        "reviews/07-k-tree.json"
+      ],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [
+        {
+          "agent": "A05",
+          "path": "proofs/PC-portfolio.md"
+        }
+      ],
+      "references": [
+        "REF-HK80",
+        "REF-CC95"
+      ]
+    },
+    {
+      "id": "PC-PORT3",
+      "agent": "A05",
+      "version": "1.0.0",
+      "key": "pc-port3",
+      "statement": "Per ogni 3-tree esistono due alberi ricoprenti i cui triangoli fondamentali congiunti generano l’intero spazio dei cicli su F₂.",
+      "type": "Conjecture",
+      "scope": "restricted",
+      "status": "EXPERIMENTALLY_SUPPORTED",
+      "definitions": [
+        "DEF-PC",
+        "DEF-PORT"
+      ],
+      "assumptions": [],
+      "dependencies": [
+        "PC-PORTK"
+      ],
+      "proof": {
+        "summary": "Ogni istanza del campione ha un certificato di rango pieno. La costruzione generale con tre alberi fornisce un diverso limite superiore.",
+        "artifacts": [
+          "proofs/PC-portfolio.md"
+        ]
+      },
+      "obligations": [
+        "Costruire due alberi arbitrari per ogni 3-tree oppure esibire un grafo per il quale nessuna coppia raggiunge il rango."
+      ],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "La proprietà si riferisce alla classe esplicita di grafi e al tipo di accesso locale specificato.",
+        "natural_proofs": "Non si ricava una proprietà costruttiva, grande e utile contro circuiti generali.",
+        "algebrization": "L’uso della parità nel grafo non confronta classi di macchine con estensioni multilineari di un oracolo."
+      },
+      "experiments": [
+        "benchmarks/PC-results.json"
+      ],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [],
+      "references": [
+        "REF-HK80",
+        "REF-CC95"
+      ]
+    },
+    {
+      "id": "PC-POLICY",
+      "agent": "A05",
+      "version": "1.0.0",
+      "key": "pc-policy",
+      "statement": "Due regole stazionarie di scelta del colore genitore bastano a esporre triangoli di rango pieno su tutti i profili di inserimento dei 3-tree.",
+      "type": "Conjecture",
+      "scope": "restricted",
+      "status": "COUNTEREXAMPLE_FOUND",
+      "definitions": [
+        "DEF-PC",
+        "DEF-PORT"
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "proof": {
+        "summary": "Nessuna coppia tra le 3.321 copre i 24 ordini terminali. Esiste anche una contraddizione combinatoria sulla partizione dei quattro colori.",
+        "artifacts": [
+          "proofs/PC-order.md"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [
+        "counterexamples/PC-witnesses.json"
+      ],
+      "barriers": {
+        "relativization": "La proprietà si riferisce alla classe esplicita di grafi e al tipo di accesso locale specificato.",
+        "natural_proofs": "Non si ricava una proprietà costruttiva, grande e utile contro circuiti generali.",
+        "algebrization": "L’uso della parità nel grafo non confronta classi di macchine con estensioni multilineari di un oracolo."
+      },
+      "experiments": [
+        "benchmarks/PC-results.json"
+      ],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [
+        {
+          "agent": "A07",
+          "path": "reviews/07-stage2.md"
+        }
+      ],
+      "references": [
+        "REF-HK80",
+        "REF-CC95"
+      ]
+    },
+    {
+      "id": "SAT-07",
+      "agent": "A02",
+      "version": "1.0.0",
+      "key": "sat-07",
+      "statement": "Sia n≥4. Se s→a e a ha archi verso due distinti pozzi b,d, allora K(D)≤3·2^(n−2)−n+1 per la relazione ibrida.",
+      "type": "Lemma",
+      "scope": "restricted",
+      "status": "INDEPENDENTLY_AUDITED",
+      "definitions": [
+        "DEF-HYB",
+        "DEF-CUT"
+      ],
+      "assumptions": [],
+      "dependencies": [
+        "F-HYBRID"
+      ],
+      "proof": {
+        "summary": "Nel ramo x_a=1 si accoppiano i prefissi invertendo i due bit dei pozzi. Nell’altro ramo si eliminano un prefisso morto e duplicati del suffisso pieno, condiviso dai due rami.",
+        "artifacts": [
+          "conjectures/SAT_second_extremum.md"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "La dimostrazione conta stati a uno specifico taglio e non quantifica sulle macchine con oracolo.",
+        "natural_proofs": "La proprietà è circoscritta a una famiglia di rappresentazioni; manca una proprietà utile contro tutti i circuiti polinomiali.",
+        "algebrization": "L’enumerazione di prefissi o il rango su F₂ non è una simulazione tra classi con oracolo esteso."
+      },
+      "experiments": [
+        "experiments/EA_refutations.json"
+      ],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [
+        {
+          "agent": "A07",
+          "path": "reviews/07-stage2.md"
+        }
+      ],
+      "references": [
+        "REF-BRY86",
+        "REF-BTV11",
+        "REF-KAS08"
+      ]
+    },
+    {
+      "id": "SAT-MONOTONE",
+      "agent": "A08",
+      "version": "1.0.0",
+      "key": "sat-monotone",
+      "statement": "Per i digrafi debolmente connessi l’aggiunta di un’implicazione non può aumentare il numero K di residui vivi al taglio.",
+      "type": "Conjecture",
+      "scope": "restricted",
+      "status": "COUNTEREXAMPLE_FOUND",
+      "definitions": [
+        "DEF-HYB",
+        "DEF-CUT"
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "proof": {
+        "summary": "Su cinque vertici l’arco 2→4 aumenta K da 15 a 16. Il controllo esaustivo sulle estensioni con un solo arco fino a quattro vertici fissa la minimalità rispetto a n.",
+        "artifacts": [
+          "conjectures/SAT_second_extremum.md"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [
+        "counterexamples/SAT_stronger_guesses.json"
+      ],
+      "barriers": {
+        "relativization": "La dimostrazione conta stati a uno specifico taglio e non quantifica sulle macchine con oracolo.",
+        "natural_proofs": "La proprietà è circoscritta a una famiglia di rappresentazioni; manca una proprietà utile contro tutti i circuiti polinomiali.",
+        "algebrization": "L’enumerazione di prefissi o il rango su F₂ non è una simulazione tra classi con oracolo esteso."
+      },
+      "experiments": [
+        "experiments/EA_refutations.json"
+      ],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [
+        {
+          "agent": "A07",
+          "path": "reviews/07-stage2.md"
+        }
+      ],
+      "references": [
+        "REF-BRY86",
+        "REF-BTV11",
+        "REF-KAS08"
+      ]
+    },
+    {
+      "id": "PC-ORDER",
+      "agent": "A05",
+      "version": "1.0.0",
+      "key": "pc-order",
+      "statement": "Un 3-tree ordinato con 44 vertici e 126 archi esclude ogni coppia di alberi con un unico genitore precedente per vertice aggiunto che esponga triangoli di rango 83.",
+      "type": "Lemma",
+      "scope": "restricted",
+      "status": "INDEPENDENTLY_AUDITED",
+      "definitions": [
+        "DEF-PC",
+        "DEF-PORT"
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "proof": {
+        "summary": "Il deficit di rango è permanente. La ricorrenza necessaria sui tre archi di una faccia lascia 49,39,33,9,0 stati dopo quattro livelli; la costruzione esplicita aggiunge 40 vertici alla K4.",
+        "artifacts": [
+          "proofs/PC-order.md"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "La proprietà si riferisce alla classe esplicita di grafi e al tipo di accesso locale specificato.",
+        "natural_proofs": "Non si ricava una proprietà costruttiva, grande e utile contro circuiti generali.",
+        "algebrization": "L’uso della parità nel grafo non confronta classi di macchine con estensioni multilineari di un oracolo."
+      },
+      "experiments": [
+        "reviews/07-order.json",
+        "benchmarks/PC-results.json"
+      ],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [
+        {
+          "agent": "A07",
+          "path": "reviews/07-stage2.md"
+        }
+      ],
+      "references": [
+        "REF-HK80",
+        "REF-CC95"
+      ]
+    },
+    {
+      "id": "PC-ORDERFALSE",
+      "agent": "A05",
+      "version": "1.0.0",
+      "key": "pc-orderfalse",
+      "statement": "Ogni istanza della congettura sui due alberi nei 3-tree ammette una coppia che usa un solo genitore precedente per ogni vertice aggiunto nell’ordine di costruzione dato.",
+      "type": "Conjecture",
+      "scope": "restricted",
+      "status": "COUNTEREXAMPLE_FOUND",
+      "definitions": [
+        "DEF-PC",
+        "DEF-PORT"
+      ],
+      "assumptions": [],
+      "dependencies": [
+        "PC-ORDER"
+      ],
+      "proof": {
+        "summary": "Il grafo ordinato di PC-ORDER richiede che una coppia eventualmente valida esca da questa classe.",
+        "artifacts": [
+          "proofs/PC-order.md"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [
+        "counterexamples/PC-witnesses.json"
+      ],
+      "barriers": {
+        "relativization": "La proprietà si riferisce alla classe esplicita di grafi e al tipo di accesso locale specificato.",
+        "natural_proofs": "Non si ricava una proprietà costruttiva, grande e utile contro circuiti generali.",
+        "algebrization": "L’uso della parità nel grafo non confronta classi di macchine con estensioni multilineari di un oracolo."
+      },
+      "experiments": [
+        "reviews/07-order.json"
+      ],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [
+        {
+          "agent": "A07",
+          "path": "reviews/07-stage2.md"
+        }
+      ],
+      "references": [
+        "REF-HK80",
+        "REF-CC95"
+      ]
+    },
+    {
+      "id": "F-HCOUNT",
+      "agent": "A10",
+      "version": "1.0.0",
+      "key": "f-hcount",
+      "statement": "Su un digrafo debolmente connesso di n≥3 vertici, K(D)+n≤2^n. Per n≥4 l’uguaglianza impone una stella entrante fuori dalla diagonale. Il maggiorante vale anche senza connettività se ogni vertice è incidente a un arco non diagonale.",
+      "type": "Theorem",
+      "scope": "restricted",
+      "status": "FORMALLY_VERIFIED",
+      "definitions": [
+        "DEF-HYB",
+        "DEF-CUT"
+      ],
+      "assumptions": [],
+      "dependencies": [
+        "F-HYBRID"
+      ],
+      "proof": {
+        "summary": "Il conteggio scarta i singoletti morti e le coppie con un arco entrante. Per due bersagli si ottiene K+2n≤2^n+3; per un solo bersaglio l’incidenza impone la forma a stella. I complementi identificano esattamente le righe contate.",
+        "artifacts": [
+          "formal/lean/PvsNP/HybridCount.lean"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "La dimostrazione conta stati a uno specifico taglio e non quantifica sulle macchine con oracolo.",
+        "natural_proofs": "La proprietà è circoscritta a una famiglia di rappresentazioni; manca una proprietà utile contro tutti i circuiti polinomiali.",
+        "algebrization": "L’enumerazione di prefissi o il rango su F₂ non è una simulazione tra classi con oracolo esteso."
+      },
+      "experiments": [],
+      "formal": {
+        "status": "kernel",
+        "declarations": [
+          "PvsNP.Hybrid.connected_equality_forces_star",
+          "PvsNP.Hybrid.connected_upper",
+          "PvsNP.Hybrid.equality_forces_star",
+          "PvsNP.Hybrid.language_mem",
+          "PvsNP.Hybrid.live_plus_losses_le",
+          "PvsNP.Hybrid.selected_card",
+          "PvsNP.Hybrid.sink_upper",
+          "PvsNP.Hybrid.two_target_bound",
+          "PvsNP.Hybrid.two_target_strict",
+          "PvsNP.Hybrid.upper_no_isolates"
+        ],
+        "evidence": [
+          "formal/verification/results.json"
+        ]
+      },
+      "reviews": [
+        {
+          "agent": "A07",
+          "path": "reviews/07-stage2.md"
+        }
+      ],
+      "references": [
+        "REF-BRY86",
+        "REF-BTV11",
+        "REF-KAS08"
+      ]
+    },
+    {
+      "id": "PC-CNF",
+      "agent": "A05",
+      "version": "1.0.0",
+      "key": "pc-cnf",
+      "statement": "Da una codifica 2-CNF di un ciclo XOR incoerente, eliminare una qualunque delle 2n clausole lascia esattamente un assegnamento sui suoi n vertici.",
+      "type": "Lemma",
+      "scope": "restricted",
+      "status": "INDEPENDENTLY_AUDITED",
+      "definitions": [
+        "DEF-PC",
+        "DEF-SAT"
+      ],
+      "assumptions": [],
+      "dependencies": [
+        "PC-LOCAL"
+      ],
+      "proof": {
+        "summary": "Le due soluzioni complementari del cammino sono escluse ciascuna da una delle due diverse clausole sull’arco rimosso.",
+        "artifacts": [
+          "proofs/PC-parity.md"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "La proprietà si riferisce alla classe esplicita di grafi e al tipo di accesso locale specificato.",
+        "natural_proofs": "Non si ricava una proprietà costruttiva, grande e utile contro circuiti generali.",
+        "algebrization": "L’uso della parità nel grafo non confronta classi di macchine con estensioni multilineari di un oracolo."
+      },
+      "experiments": [
+        "benchmarks/PC-results.json"
+      ],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [
+        {
+          "agent": "A07",
+          "path": "reviews/07-stage2.md"
+        }
+      ],
+      "references": [
+        "REF-HK80",
+        "REF-SCH78"
+      ]
+    },
+    {
+      "id": "MC-CENSUS-2",
+      "agent": "A01",
+      "version": "1.0.0",
+      "key": "mc-census-2",
+      "statement": "Per le 16 funzioni di due bit, con soli NOR binari, x,y,0,1 gratuiti e fan-out illimitato, il numero di funzioni a taglia minima 0…5 è rispettivamente 4,3,3,3,2,1; XOR è l’unica a taglia 5.",
+      "type": "Experiment",
+      "scope": "finite",
+      "status": "INDEPENDENTLY_AUDITED",
+      "definitions": [
+        "DEF-NOR"
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "proof": {
+        "summary": "BFS sulle funzioni disponibili, certificati per ogni tavola e enumerazione di tutti i programmi ordinati fino a quattro porte, inclusi duplicati.",
+        "artifacts": [
+          "proofs/MC-census.md"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "La dimostrazione conta stati a uno specifico taglio e non quantifica sulle macchine con oracolo.",
+        "natural_proofs": "La proprietà è circoscritta a una famiglia di rappresentazioni; manca una proprietà utile contro tutti i circuiti polinomiali.",
+        "algebrization": "L’enumerazione di prefissi o il rango su F₂ non è una simulazione tra classi con oracolo esteso."
+      },
+      "experiments": [
+        "benchmarks/MC_results.json"
+      ],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [
+        {
+          "agent": "A07",
+          "path": "reviews/07-final.md"
+        }
+      ],
+      "references": [
+        "REF-KC00",
+        "REF-AB09"
+      ]
+    },
+    {
+      "id": "PC-TRACE",
+      "agent": "A00",
+      "version": "1.0.0",
+      "key": "pc-trace",
+      "statement": "Su un ciclo binario segnato il numero di soluzioni è la traccia del prodotto delle permutazioni M_b, pari a 2 per XOR nullo e a 0 per XOR dispari.",
+      "type": "Lemma",
+      "scope": "restricted",
+      "status": "INDEPENDENTLY_AUDITED",
+      "definitions": [
+        "DEF-PC",
+        "DEF-TRACE"
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "proof": {
+        "summary": "Espansione della traccia sui bit intermedi e identità M_b M_c = M_(b⊕c).",
+        "artifacts": [
+          "proofs/methods.md"
+        ]
+      },
+      "obligations": [],
+      "counterexamples": [],
+      "barriers": {
+        "relativization": "La proprietà si riferisce alla classe esplicita di grafi e al tipo di accesso locale specificato.",
+        "natural_proofs": "Non si ricava una proprietà costruttiva, grande e utile contro circuiti generali.",
+        "algebrization": "L’uso della parità nel grafo non confronta classi di macchine con estensioni multilineari di un oracolo."
+      },
+      "experiments": [
+        "benchmarks/transfer.json"
+      ],
+      "formal": {
+        "status": "none",
+        "declarations": [],
+        "evidence": []
+      },
+      "reviews": [
+        {
+          "agent": "A07",
+          "path": "reviews/07-final.md"
+        }
+      ],
+      "references": [
+        "REF-HK80",
+        "REF-SCH78"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "version": "1.0.0",
+  "jobs": [
+    {
+      "id": "integrity",
+      "argv": [
+        "@python",
+        "validators/integrity.py"
+      ],
+      "requires": [],
+      "timeout_seconds": 150,
+      "extended": false
+    },
+    {
+      "id": "claims",
+      "argv": [
+        "@python",
+        "validators/registry.py"
+      ],
+      "requires": [
+        "integrity"
+      ],
+      "timeout_seconds": 150,
+      "extended": false
+    },
+    {
+      "id": "python-tests",
+      "argv": [
+        "@python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "requires": [
+        "kernel"
+      ],
+      "timeout_seconds": 150,
+      "extended": false
+    },
+    {
+      "id": "kernel",
+      "argv": [
+        "@python",
+        "formal/verification/check.py"
+      ],
+      "requires": [
+        "integrity"
+      ],
+      "timeout_seconds": 900,
+      "extended": false
+    },
+    {
+      "id": "resolution",
+      "argv": [
+        "@python",
+        "experiments/proof_search.py",
+        "--check"
+      ],
+      "requires": [
+        "integrity"
+      ],
+      "timeout_seconds": 240,
+      "extended": false
+    },
+    {
+      "id": "graph-encodings",
+      "argv": [
+        "@python",
+        "experiments/graph_controls.py",
+        "--check"
+      ],
+      "requires": [
+        "integrity"
+      ],
+      "timeout_seconds": 240,
+      "extended": false
+    },
+    {
+      "id": "signed-parity",
+      "argv": [
+        "@python",
+        "experiments/PC-reproduce.py",
+        "--check"
+      ],
+      "requires": [
+        "integrity"
+      ],
+      "timeout_seconds": 240,
+      "extended": false
+    },
+    {
+      "id": "sat-replay",
+      "argv": [
+        "@python",
+        "experiments/EA_reproduce.py",
+        "--check",
+        "experiments/EA_results.json"
+      ],
+      "requires": [
+        "integrity"
+      ],
+      "timeout_seconds": 240,
+      "extended": false
+    },
+    {
+      "id": "tree-prufer",
+      "argv": [
+        "@python",
+        "experiments/EA_reproduce.py",
+        "--tree7-only",
+        "--check",
+        "experiments/EA_tree7.json"
+      ],
+      "requires": [
+        "sat-replay"
+      ],
+      "timeout_seconds": 360,
+      "extended": true
+    },
+    {
+      "id": "tree-shapes",
+      "argv": [
+        "@python",
+        "experiments/EA_reproduce.py",
+        "--shapes-only",
+        "--check",
+        "experiments/EA_tree_shapes.json"
+      ],
+      "requires": [
+        "sat-replay"
+      ],
+      "timeout_seconds": 600,
+      "extended": true
+    },
+    {
+      "id": "review-07",
+      "argv": [
+        "@python",
+        "reviews/07-independent.py",
+        "--check"
+      ],
+      "requires": [
+        "integrity"
+      ],
+      "timeout_seconds": 240,
+      "extended": false
+    },
+    {
+      "id": "review-07-ktrees",
+      "argv": [
+        "@python",
+        "reviews/07-k-tree.py",
+        "--check"
+      ],
+      "requires": [
+        "integrity"
+      ],
+      "timeout_seconds": 180,
+      "extended": false
+    },
+    {
+      "id": "review-10-enumeration",
+      "argv": [
+        "@python",
+        "orchestrator/compare.py",
+        "python",
+        "reviews/10-enumerate.py",
+        "reviews/10-enumeration.json"
+      ],
+      "requires": [
+        "integrity"
+      ],
+      "timeout_seconds": 240,
+      "extended": false
+    },
+    {
+      "id": "review-10-digraphs",
+      "argv": [
+        "@python",
+        "orchestrator/compare.py",
+        "cpp",
+        "reviews/10-extremal.cpp",
+        "reviews/10-extremal.json"
+      ],
+      "requires": [
+        "integrity"
+      ],
+      "timeout_seconds": 240,
+      "extended": false
+    },
+    {
+      "id": "review-10-twotrees",
+      "argv": [
+        "@python",
+        "orchestrator/compare.py",
+        "python",
+        "reviews/10-twotrees.py",
+        "reviews/10-twotrees.json"
+      ],
+      "requires": [
+        "integrity"
+      ],
+      "timeout_seconds": 240,
+      "extended": false
+    },
+    {
+      "id": "review-10-separate-proof",
+      "argv": [
+        "@python",
+        "orchestrator/compare.py",
+        "lean",
+        "reviews/10-independent.lean",
+        "reviews/10-lean-audit.txt"
+      ],
+      "requires": [
+        "integrity"
+      ],
+      "timeout_seconds": 240,
+      "extended": false
+    },
+    {
+      "id": "review-10-import-audit",
+      "argv": [
+        "@python",
+        "orchestrator/compare.py",
+        "lake",
+        "reviews/10-import-audit.lean",
+        "reviews/10-import-audit.txt"
+      ],
+      "requires": [
+        "kernel"
+      ],
+      "timeout_seconds": 240,
+      "extended": false
+    },
+    {
+      "id": "blind-seal",
+      "argv": [
+        "sha256sum",
+        "-c",
+        "reviews/10-blind.sha256"
+      ],
+      "requires": [
+        "integrity"
+      ],
+      "timeout_seconds": 150,
+      "extended": false
+    },
+    {
+      "id": "stage-two-seal",
+      "argv": [
+        "sha256sum",
+        "-c",
+        "reviews/10-stage2.sha256"
+      ],
+      "requires": [
+        "integrity"
+      ],
+      "timeout_seconds": 150,
+      "extended": false
+    },
+    {
+      "id": "sat-refutations",
+      "argv": [
+        "@python",
+        "experiments/EA_refutations.py",
+        "--check",
+        "experiments/EA_refutations.json"
+      ],
+      "requires": [
+        "integrity"
+      ],
+      "timeout_seconds": 240,
+      "extended": false
+    },
+    {
+      "id": "review-07-order",
+      "argv": [
+        "@python",
+        "reviews/07-order.py",
+        "--check"
+      ],
+      "requires": [
+        "integrity"
+      ],
+      "timeout_seconds": 240,
+      "extended": false
+    },
+    {
+      "id": "matrix-trace",
+      "argv": [
+        "@python",
+        "experiments/matrix_cycle.py",
+        "--check"
+      ],
+      "requires": [
+        "integrity"
+      ],
+      "timeout_seconds": 240,
+      "extended": false
+    },
+    {
+      "id": "sat-benchmark-structure",
+      "argv": [
+        "@python",
+        "benchmarks/EA_profile.py",
+        "--compare-structure",
+        "benchmarks/EA_measurements.json"
+      ],
+      "requires": [
+        "integrity"
+      ],
+      "timeout_seconds": 240,
+      "extended": false
+    },
+    {
+      "id": "circuit-census",
+      "argv": [
+        "@python",
+        "experiments/MC_census.py",
+        "--check"
+      ],
+      "requires": [
+        "integrity"
+      ],
+      "timeout_seconds": 120,
+      "extended": false
+    },
+    {
+      "id": "review-07-final",
+      "argv": [
+        "@python",
+        "orchestrator/compare.py",
+        "python",
+        "reviews/07-final-check.py",
+        "reviews/07-final-check.json"
+      ],
+      "requires": [
+        "integrity"
+      ],
+      "timeout_seconds": 180,
+      "extended": false
+    },
+    {
+      "id": "review-07-goals",
+      "argv": [
+        "@python",
+        "orchestrator/compare.py",
+        "lake",
+        "reviews/07-final.lean",
+        "reviews/07-final-axioms.txt"
+      ],
+      "requires": [
+        "kernel"
+      ],
+      "timeout_seconds": 180,
+      "extended": false
+    },
+    {
+      "id": "markdown-links",
+      "argv": [
+        "@python",
+        "validators/links.py"
+      ],
+      "requires": [
+        "integrity"
+      ],
+      "timeout_seconds": 180,
+      "extended": false
+    }
+  ]
+}

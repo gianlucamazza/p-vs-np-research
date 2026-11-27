@@ -1,0 +1,26 @@
+{
+  "capture": "initial and final capability checks, Linux x86_64",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.12.14",
+  "git": "git version 2.56.1",
+  "cxx": "c++ (Debian 14.2.0-19) 14.2.0",
+  "python_lock": {
+    "jsonschema": "4.26.0",
+    "jsonschema-specifications": "2025.9.1",
+    "rpds-py": "2026.6.3",
+    "attrs": "26.1.0",
+    "typing-extensions": "4.16.0",
+    "referencing": "0.37.0"
+  },
+  "lean_release": "4.19.0",
+  "lean_revision": "6caaee842e9495688c1567e78c0e68dbb96942aa",
+  "mathlib_revision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "additional_not_required_at_start": {
+    "coqc": false,
+    "isabelle": false,
+    "sage": false,
+    "z3": false
+  },
+  "cpu_parallel_jobs_in_run": 3,
+  "network": "First restore uses pinned release, Git repositories and Mathlib build cache. Mathematical replays operate locally after restoration."
+}

@@ -1,0 +1,102 @@
+{
+  "complete_connected_digraph_controls": [
+    {
+      "SAT_07_maximum_observed": null,
+      "SAT_07_motif_hits": 0,
+      "connected_digraphs": 1,
+      "single_arc_extensions": {
+        "decrease": 0,
+        "equal": 0,
+        "increase": 0
+      },
+      "vertices": 1
+    },
+    {
+      "SAT_07_maximum_observed": null,
+      "SAT_07_motif_hits": 0,
+      "connected_digraphs": 3,
+      "single_arc_extensions": {
+        "decrease": 2,
+        "equal": 0,
+        "increase": 0
+      },
+      "vertices": 2
+    },
+    {
+      "SAT_07_maximum_observed": null,
+      "SAT_07_motif_hits": 0,
+      "connected_digraphs": 54,
+      "single_arc_extensions": {
+        "decrease": 96,
+        "equal": 48,
+        "increase": 0
+      },
+      "vertices": 3
+    },
+    {
+      "SAT_07_maximum_observed": 7,
+      "SAT_07_motif_hits": 90,
+      "connected_digraphs": 3834,
+      "single_arc_extensions": {
+        "decrease": 12396,
+        "equal": 9852,
+        "increase": 0
+      },
+      "vertices": 4
+    }
+  ],
+  "complete_labelled_tree_motif_controls": [
+    {
+      "SAT_07_maximum_observed": 7,
+      "SAT_07_motif_hits": 12,
+      "SAT_07_upper_bound": 9,
+      "tested_labelled_orientations": 128,
+      "vertices": 4
+    },
+    {
+      "SAT_07_maximum_observed": 17,
+      "SAT_07_motif_hits": 290,
+      "SAT_07_upper_bound": 20,
+      "tested_labelled_orientations": 2000,
+      "vertices": 5
+    },
+    {
+      "SAT_07_maximum_observed": 36,
+      "SAT_07_motif_hits": 7950,
+      "SAT_07_upper_bound": 43,
+      "tested_labelled_orientations": 41472,
+      "vertices": 6
+    }
+  ],
+  "independent_generator_check": {
+    "histograms_reconciled_for_n": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "second_extremum_equal_to_candidate_for_n": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "independent_truthtable_checks": {
+    "SAT-CE-05": [
+      10,
+      9
+    ],
+    "SAT-CE-06": [
+      15,
+      16
+    ]
+  },
+  "version": 1
+}

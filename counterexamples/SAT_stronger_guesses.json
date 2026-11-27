@@ -1,0 +1,16 @@
+{
+  "SAT-CE-05": {
+    "generalization": "For every n>=4 and every non-in-star oriented tree, at least n-1 distinct formal (forced-set,parity) signatures are lost when passing to distinct nonempty semantic residuals.",
+    "out_star_rows": [15,2,4,8],
+    "symbolic_semantic_counts": [10,9],
+    "minimality": "Four vertices is the smallest size allowed by the stated generalization. The out-star gives a loss of exactly one for all n>=4."
+  },
+  "SAT-CE-06": {
+    "generalization": "Adding a single off-diagonal implication to a weakly connected digraph cannot increase its number of distinct nonempty semantic residuals at X|Y.",
+    "tree_rows": [13,3,4,8,18],
+    "tree_arcs": [[0,2],[0,3],[1,0],[4,1]],
+    "add_arc": [2,4],
+    "nonempty_residual_counts": [15,16],
+    "minimality": "All one-arc insertions in all weakly connected loopless simple digraphs on 1..4 vertices are truth-tabled in EA_refutations.py. The witness starts from four arcs on five vertices, also minimal for weak connectivity."
+  }
+}

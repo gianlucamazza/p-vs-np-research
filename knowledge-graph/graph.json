@@ -1,0 +1,2067 @@
+{
+  "version": "1.0.0",
+  "nodes": [
+    {
+      "id": "ASM-CLOSURE",
+      "type": "Assumption",
+      "label": "La composizione si compila in una singola macchina del modello locale",
+      "artifact": "formal/lean/PvsNP/Machines.lean"
+    },
+    {
+      "id": "ASM-COMPLETE",
+      "type": "Assumption",
+      "label": "Il linguaggio K è NP-completo nel modello locale",
+      "artifact": "formal/lean/PvsNP/Machines.lean"
+    },
+    {
+      "id": "AX-CHOICE",
+      "type": "Axiom",
+      "label": "Classical.choice",
+      "artifact": "formal/verification/results.json"
+    },
+    {
+      "id": "AX-PROP",
+      "type": "Axiom",
+      "label": "propext",
+      "artifact": "formal/verification/results.json"
+    },
+    {
+      "id": "AX-QUOT",
+      "type": "Axiom",
+      "label": "Quot.sound",
+      "artifact": "formal/verification/results.json"
+    },
+    {
+      "id": "BAR-ALG",
+      "type": "Barrier",
+      "label": "Algebrizzazione",
+      "artifact": "literature/barriers.md"
+    },
+    {
+      "id": "BAR-NAT",
+      "type": "Barrier",
+      "label": "Natural proofs",
+      "artifact": "literature/barriers.md"
+    },
+    {
+      "id": "BAR-REL",
+      "type": "Barrier",
+      "label": "Relativizzazione",
+      "artifact": "literature/barriers.md"
+    },
+    {
+      "id": "DEF-AFF",
+      "type": "Definition",
+      "label": "Immagini, ranghi e fibre su F₂",
+      "artifact": "proofs/SAT_residuals.md"
+    },
+    {
+      "id": "DEF-CUT",
+      "type": "Definition",
+      "label": "Funzione residua e prefissi equivalenti",
+      "artifact": "proofs/SAT_residuals.md"
+    },
+    {
+      "id": "DEF-GRAPH",
+      "type": "Definition",
+      "label": "Problemi decisionali su grafi semplici espliciti",
+      "artifact": "proofs/resolution-and-graphs.md"
+    },
+    {
+      "id": "DEF-HYB",
+      "type": "Definition",
+      "label": "Relazione fra prefisso e suffisso con implicazioni e parità",
+      "artifact": "proofs/SAT_hybrid.md"
+    },
+    {
+      "id": "DEF-MODEL",
+      "type": "Definition",
+      "label": "DTM, NTM, clock, spazio e bit",
+      "artifact": "definitions/problem.md"
+    },
+    {
+      "id": "DEF-NOR",
+      "type": "Definition",
+      "label": "Circuiti NOR binari con costanti e fan-out illimitato",
+      "artifact": "proofs/MC-census.md"
+    },
+    {
+      "id": "DEF-PC",
+      "type": "Definition",
+      "label": "Grafo semplice segnato, potenziale, ciclo e componente",
+      "artifact": "proofs/PC-parity.md"
+    },
+    {
+      "id": "DEF-PORT",
+      "type": "Definition",
+      "label": "Albero di costruzione, ciclo fondamentale, rango dei triangoli",
+      "artifact": "proofs/PC-portfolio.md"
+    },
+    {
+      "id": "DEF-RED",
+      "type": "Definition",
+      "label": "Riduzione totale many-one e completezza",
+      "artifact": "definitions/problem.md"
+    },
+    {
+      "id": "DEF-RES",
+      "type": "Definition",
+      "label": "Risoluzione binaria, vocabolario finito e derivazioni",
+      "artifact": "proofs/resolution-and-graphs.md"
+    },
+    {
+      "id": "DEF-SAT",
+      "type": "Definition",
+      "label": "CNF, soddisfacibilità, ordine esplicito",
+      "artifact": "algorithms/SAT_frontier.md"
+    },
+    {
+      "id": "DEF-TRACE",
+      "type": "Definition",
+      "label": "Matrice di trasferimento per un vincolo XOR binario",
+      "artifact": "proofs/methods.md"
+    },
+    {
+      "id": "DIR-NONLOCAL",
+      "type": "Lemma",
+      "label": "Un eventuale algoritmo universale per la coppia nei 3-tree deve permettere scelte fuori dal vincolo cronologico sul testimone.",
+      "artifact": "proofs/PC-order.md"
+    },
+    {
+      "id": "EV-03206496EBE3",
+      "type": "Proof",
+      "label": "proofs/SAT_hybrid.md",
+      "artifact": "proofs/SAT_hybrid.md"
+    },
+    {
+      "id": "EV-06405C80CE13",
+      "type": "Proof",
+      "label": "proofs/SAT_residuals.md",
+      "artifact": "proofs/SAT_residuals.md"
+    },
+    {
+      "id": "EV-16F56F9BC421",
+      "type": "Proof",
+      "label": "formal/lean/PvsNP/Hybrid.lean",
+      "artifact": "formal/lean/PvsNP/Hybrid.lean"
+    },
+    {
+      "id": "EV-1BB24AC5ECEB",
+      "type": "Proof",
+      "label": "definitions/problem.md",
+      "artifact": "definitions/problem.md"
+    },
+    {
+      "id": "EV-21E26B948FEA",
+      "type": "Counterexample",
+      "label": "counterexamples/resolution.md",
+      "artifact": "counterexamples/resolution.md"
+    },
+    {
+      "id": "EV-27AF0EAC62D6",
+      "type": "Proof",
+      "label": "proofs/PC-portfolio.md",
+      "artifact": "proofs/PC-portfolio.md"
+    },
+    {
+      "id": "EV-27CB904EAB4E",
+      "type": "Experiment",
+      "label": "reviews/07-order.json",
+      "artifact": "reviews/07-order.json"
+    },
+    {
+      "id": "EV-369B9D420041",
+      "type": "Experiment",
+      "label": "experiments/EA_refutations.json",
+      "artifact": "experiments/EA_refutations.json"
+    },
+    {
+      "id": "EV-4131D99FF161",
+      "type": "Experiment",
+      "label": "experiments/EA_tree7.json",
+      "artifact": "experiments/EA_tree7.json"
+    },
+    {
+      "id": "EV-4B3265C7BF58",
+      "type": "Experiment",
+      "label": "benchmarks/PC-results.json",
+      "artifact": "benchmarks/PC-results.json"
+    },
+    {
+      "id": "EV-50AC9EDD6B6C",
+      "type": "Proof",
+      "label": "formal/lean/PvsNP/Equality.lean",
+      "artifact": "formal/lean/PvsNP/Equality.lean"
+    },
+    {
+      "id": "EV-54CCA6CA94C6",
+      "type": "Proof",
+      "label": "proofs/MC-census.md",
+      "artifact": "proofs/MC-census.md"
+    },
+    {
+      "id": "EV-65ED3615F4DB",
+      "type": "Proof",
+      "label": "formal/verification/results.json",
+      "artifact": "formal/verification/results.json"
+    },
+    {
+      "id": "EV-6B67D232C378",
+      "type": "Counterexample",
+      "label": "counterexamples/SAT_witnesses.json",
+      "artifact": "counterexamples/SAT_witnesses.json"
+    },
+    {
+      "id": "EV-7A800CA1391F",
+      "type": "Experiment",
+      "label": "benchmarks/MC_results.json",
+      "artifact": "benchmarks/MC_results.json"
+    },
+    {
+      "id": "EV-7AECC3D39444",
+      "type": "Proof",
+      "label": "proofs/PC-order.md",
+      "artifact": "proofs/PC-order.md"
+    },
+    {
+      "id": "EV-7B1D359D0C2C",
+      "type": "Experiment",
+      "label": "reviews/10-twotrees.json",
+      "artifact": "reviews/10-twotrees.json"
+    },
+    {
+      "id": "EV-83A5F8F5E3B1",
+      "type": "Experiment",
+      "label": "reviews/10-extremal.json",
+      "artifact": "reviews/10-extremal.json"
+    },
+    {
+      "id": "EV-9C65FCF6C833",
+      "type": "Proof",
+      "label": "formal/lean/PvsNP/Machines.lean",
+      "artifact": "formal/lean/PvsNP/Machines.lean"
+    },
+    {
+      "id": "EV-9DAFC48B7928",
+      "type": "Experiment",
+      "label": "experiments/EA_results.json",
+      "artifact": "experiments/EA_results.json"
+    },
+    {
+      "id": "EV-9E68D4812407",
+      "type": "Experiment",
+      "label": "reviews/07-k-tree.json",
+      "artifact": "reviews/07-k-tree.json"
+    },
+    {
+      "id": "EV-A0286906C891",
+      "type": "Counterexample",
+      "label": "counterexamples/PC-witnesses.json",
+      "artifact": "counterexamples/PC-witnesses.json"
+    },
+    {
+      "id": "EV-B1EEA5108330",
+      "type": "Proof",
+      "label": "conjectures/SAT_second_extremum.md",
+      "artifact": "conjectures/SAT_second_extremum.md"
+    },
+    {
+      "id": "EV-B513317AD440",
+      "type": "Proof",
+      "label": "proofs/resolution-and-graphs.md",
+      "artifact": "proofs/resolution-and-graphs.md"
+    },
+    {
+      "id": "EV-BE2E76C97E84",
+      "type": "Experiment",
+      "label": "benchmarks/resolution.json",
+      "artifact": "benchmarks/resolution.json"
+    },
+    {
+      "id": "EV-BEC8C2BAD0E6",
+      "type": "Proof",
+      "label": "proofs/PC-parity.md",
+      "artifact": "proofs/PC-parity.md"
+    },
+    {
+      "id": "EV-C391959CAC6C",
+      "type": "Proof",
+      "label": "algorithms/SAT_frontier.md",
+      "artifact": "algorithms/SAT_frontier.md"
+    },
+    {
+      "id": "EV-CFCBA11D5A73",
+      "type": "Experiment",
+      "label": "benchmarks/graph.json",
+      "artifact": "benchmarks/graph.json"
+    },
+    {
+      "id": "EV-D27949AABC2A",
+      "type": "Experiment",
+      "label": "experiments/EA_tree_shapes.json",
+      "artifact": "experiments/EA_tree_shapes.json"
+    },
+    {
+      "id": "EV-D5A7020AC991",
+      "type": "Counterexample",
+      "label": "counterexamples/SAT_stronger_guesses.json",
+      "artifact": "counterexamples/SAT_stronger_guesses.json"
+    },
+    {
+      "id": "EV-E8B0217585A9",
+      "type": "Proof",
+      "label": "formal/lean/PvsNP/HybridCount.lean",
+      "artifact": "formal/lean/PvsNP/HybridCount.lean"
+    },
+    {
+      "id": "EV-EA6AB5C52898",
+      "type": "Proof",
+      "label": "proofs/methods.md",
+      "artifact": "proofs/methods.md"
+    },
+    {
+      "id": "EV-EF5DC46A851B",
+      "type": "Experiment",
+      "label": "reviews/10-enumeration.json",
+      "artifact": "reviews/10-enumeration.json"
+    },
+    {
+      "id": "EV-F12E6D0C7BFC",
+      "type": "Proof",
+      "label": "formal/lean/PvsNP/Resources.lean",
+      "artifact": "formal/lean/PvsNP/Resources.lean"
+    },
+    {
+      "id": "EV-F2C0D9DCFB88",
+      "type": "Proof",
+      "label": "formal/lean/PvsNP/Resolution.lean",
+      "artifact": "formal/lean/PvsNP/Resolution.lean"
+    },
+    {
+      "id": "EV-F8B7CAABD4DC",
+      "type": "Proof",
+      "label": "proofs/07-portfolio.md",
+      "artifact": "proofs/07-portfolio.md"
+    },
+    {
+      "id": "EV-F8E124A3BD22",
+      "type": "Proof",
+      "label": "formal/lean/PvsNP/Reductions.lean",
+      "artifact": "formal/lean/PvsNP/Reductions.lean"
+    },
+    {
+      "id": "EV-FE4D9DF6ACA1",
+      "type": "Experiment",
+      "label": "benchmarks/transfer.json",
+      "artifact": "benchmarks/transfer.json"
+    },
+    {
+      "id": "F-CLASS",
+      "type": "Theorem",
+      "label": "Nel modello definito, P⊆NP, P⊆PSPACE e P⊆EXP.",
+      "reference_ids": [
+        "REF-COOK-CMI",
+        "REF-AB09"
+      ]
+    },
+    {
+      "id": "F-COMPLETE",
+      "type": "Theorem",
+      "label": "Per un linguaggio K completo e assumendo ReductionClosure per la singola macchina locale, PEqualsNP ↔ InP K.",
+      "reference_ids": [
+        "REF-COOK-CMI",
+        "REF-AB09"
+      ]
+    },
+    {
+      "id": "F-EQ",
+      "type": "Theorem",
+      "label": "Un encoder deterministico esatto per l’uguaglianza di due blocchi di m bit raggiunge esattamente 2^m stati al taglio; anche ogni streaming deterministico esatto ha almeno 2^m stati disponibili.",
+      "reference_ids": [
+        "REF-BRY86",
+        "REF-KN97"
+      ]
+    },
+    {
+      "id": "F-HCOUNT",
+      "type": "Theorem",
+      "label": "Su un digrafo debolmente connesso di n≥3 vertici, K(D)+n≤2^n. Per n≥4 l’uguaglianza impone una stella entrante fuori dalla diagonale. Il maggiorante vale anche senza connettività se ogni vertice è incidente a un arco non diagonale.",
+      "reference_ids": [
+        "REF-BRY86",
+        "REF-BTV11",
+        "REF-KAS08"
+      ]
+    },
+    {
+      "id": "F-HYBRID",
+      "type": "Lemma",
+      "label": "Nella relazione ibrida, il complemento traduce supporti in buchi. Un singolo buco bersaglio dall’esterno dà residuo vuoto; due buchi con un arco entrante danno il solo suffisso pieno, come il prefisso pieno.",
+      "reference_ids": [
+        "REF-BRY86",
+        "REF-BTV11",
+        "REF-KAS08"
+      ]
+    },
+    {
+      "id": "F-MODEL",
+      "type": "Theorem",
+      "label": "Nel modello locale: i rami fino al tempo t usano solo t bit, l’arresto è stabile, la posizione assoluta e il numero di bit emessi non superano il tempo.",
+      "reference_ids": [
+        "REF-COOK-CMI",
+        "REF-AB09"
+      ]
+    },
+    {
+      "id": "F-RED",
+      "type": "Theorem",
+      "label": "Una trasduzione many-one e un decider polinomiali in cascata rispettano equivalenza, terminazione e un unico maggiorante polinomiale comprensivo della copia.",
+      "reference_ids": [
+        "REF-COOK-CMI",
+        "REF-AB09"
+      ]
+    },
+    {
+      "id": "F-RES",
+      "type": "Theorem",
+      "label": "Nel calcolo Lean sulle clausole finite, i modelli delle premesse soddisfano ogni clausola derivata. Derivare la clausola vuota esclude ogni modello.",
+      "reference_ids": [
+        "REF-CR79",
+        "REF-BSW01"
+      ]
+    },
+    {
+      "id": "GOAL-SATIN",
+      "type": "Conjecture",
+      "label": "SAT appartiene a P nel modello uniforme di Cook.",
+      "artifact": "definitions/problem.md"
+    },
+    {
+      "id": "GOAL-SATOUT",
+      "type": "Conjecture",
+      "label": "SAT non appartiene a P nel modello uniforme di Cook.",
+      "artifact": "definitions/problem.md"
+    },
+    {
+      "id": "GRAPH-01",
+      "type": "Algorithm",
+      "label": "Le tre codifiche CNF di colorabilità, clique e ciclo hamiltoniano su grafi semplici espliciti sono equisoddisfacibili con la rispettiva decisione e di taglia polinomiale.",
+      "reference_ids": [
+        "REF-KARP72",
+        "REF-AB09"
+      ]
+    },
+    {
+      "id": "MC-CENSUS-2",
+      "type": "Experiment",
+      "label": "Per le 16 funzioni di due bit, con soli NOR binari, x,y,0,1 gratuiti e fan-out illimitato, il numero di funzioni a taglia minima 0…5 è rispettivamente 4,3,3,3,2,1; XOR è l’unica a taglia 5.",
+      "reference_ids": [
+        "REF-KC00",
+        "REF-AB09"
+      ]
+    },
+    {
+      "id": "PC-CNF",
+      "type": "Lemma",
+      "label": "Da una codifica 2-CNF di un ciclo XOR incoerente, eliminare una qualunque delle 2n clausole lascia esattamente un assegnamento sui suoi n vertici.",
+      "reference_ids": [
+        "REF-HK80",
+        "REF-SCH78"
+      ]
+    },
+    {
+      "id": "PC-LOCAL",
+      "type": "Lemma",
+      "label": "Ogni ciclo semplice con XOR delle etichette dispari è inconsistente mentre ogni sottosistema proprio di equazioni è consistente. L’encoding in 2-CNF è minimale per cancellazione di clausole.",
+      "reference_ids": [
+        "REF-HK80",
+        "REF-SCH78"
+      ]
+    },
+    {
+      "id": "PC-LOCALFALSE",
+      "type": "Conjecture",
+      "label": "Per un k fissato, soddisfacibilità indipendente di tutti i sottosistemi di ≤k equazioni implica soddisfacibilità di qualunque grafo di vincoli XOR binari.",
+      "reference_ids": [
+        "REF-HK80",
+        "REF-SCH78"
+      ]
+    },
+    {
+      "id": "PC-MIN",
+      "type": "Lemma",
+      "label": "Per il test che ogni insieme di ≤k equazioni sia indipendentemente soddisfacibile, il primo ciclo semplice falso positivo ha n=max(3,k+1) e segni 00…01, nell’ordine (n,peso,tupla) specificato.",
+      "reference_ids": [
+        "REF-HK80",
+        "REF-SCH78"
+      ]
+    },
+    {
+      "id": "PC-ONE",
+      "type": "Conjecture",
+      "label": "Su ogni 2-tree basta fissare un singolo albero per esporre un ciclo dispari più corto possibile per ogni segnatura incoerente.",
+      "reference_ids": [
+        "REF-HK80",
+        "REF-CC95"
+      ]
+    },
+    {
+      "id": "PC-ORDER",
+      "type": "Lemma",
+      "label": "Un 3-tree ordinato con 44 vertici e 126 archi esclude ogni coppia di alberi con un unico genitore precedente per vertice aggiunto che esponga triangoli di rango 83.",
+      "reference_ids": [
+        "REF-HK80",
+        "REF-CC95"
+      ]
+    },
+    {
+      "id": "PC-ORDERFALSE",
+      "type": "Conjecture",
+      "label": "Ogni istanza della congettura sui due alberi nei 3-tree ammette una coppia che usa un solo genitore precedente per ogni vertice aggiunto nell’ordine di costruzione dato.",
+      "reference_ids": [
+        "REF-HK80",
+        "REF-CC95"
+      ]
+    },
+    {
+      "id": "PC-POLICY",
+      "type": "Conjecture",
+      "label": "Due regole stazionarie di scelta del colore genitore bastano a esporre triangoli di rango pieno su tutti i profili di inserimento dei 3-tree.",
+      "reference_ids": [
+        "REF-HK80",
+        "REF-CC95"
+      ]
+    },
+    {
+      "id": "PC-PORT2",
+      "type": "Lemma",
+      "label": "Per un 2-tree esistono due alberi ricoprenti fissati prima dei segni le cui famiglie di triangoli fondamentali generano lo spazio ciclico. Sul 3-sun un solo albero non basta per tutti i segni.",
+      "reference_ids": [
+        "REF-HK80",
+        "REF-CC95"
+      ]
+    },
+    {
+      "id": "PC-PORT3",
+      "type": "Conjecture",
+      "label": "Per ogni 3-tree esistono due alberi ricoprenti i cui triangoli fondamentali congiunti generano l’intero spazio dei cicli su F₂.",
+      "reference_ids": [
+        "REF-HK80",
+        "REF-CC95"
+      ]
+    },
+    {
+      "id": "PC-PORTK",
+      "type": "Lemma",
+      "label": "Per ogni k-tree costruito da K_(k+1) con k≥2, esistono k alberi ricoprenti che rendono fondamentale ogni triangolo in almeno uno di essi.",
+      "reference_ids": [
+        "REF-HK80",
+        "REF-CC95"
+      ]
+    },
+    {
+      "id": "PC-POT",
+      "type": "Theorem",
+      "label": "Un grafo semplice segnato ammette potenziali binari verificanti le differenze sugli archi sse ogni ciclo ha XOR nullo. Se consistente ha 2^c soluzioni, c componenti inclusi gli isolati.",
+      "reference_ids": [
+        "REF-HK80",
+        "REF-SCH78"
+      ]
+    },
+    {
+      "id": "PC-TRACE",
+      "type": "Lemma",
+      "label": "Su un ciclo binario segnato il numero di soluzioni è la traccia del prodotto delle permutazioni M_b, pari a 2 per XOR nullo e a 0 per XOR dispari.",
+      "reference_ids": [
+        "REF-HK80",
+        "REF-SCH78"
+      ]
+    },
+    {
+      "id": "PNP-EQUAL",
+      "type": "Conjecture",
+      "label": "Per tutti i linguaggi binari L, L∈NP implica L∈P.",
+      "reference_ids": [
+        "REF-CMI",
+        "REF-COOK-CMI",
+        "REF-COOK71"
+      ]
+    },
+    {
+      "id": "PNP-SEPARATE",
+      "type": "Conjecture",
+      "label": "Esiste un linguaggio binario L che appartiene a NP e non appartiene a P.",
+      "reference_ids": [
+        "REF-CMI",
+        "REF-COOK-CMI",
+        "REF-BGS75",
+        "REF-RR97",
+        "REF-AW09"
+      ]
+    },
+    {
+      "id": "REF-AB09",
+      "type": "Reference",
+      "label": "Sanjeev Arora e Boaz Barak, Computational Complexity: A Modern Approach, Cambridge University Press, 2009",
+      "artifact": "literature/sources.json",
+      "url": "https://assets.cambridge.org/97805214/24264/frontmatter/9780521424264_frontmatter.pdf"
+    },
+    {
+      "id": "REF-AFP23",
+      "type": "Reference",
+      "label": "Frank J. Balbach, The Cook-Levin theorem, Archive of Formal Proofs, 8 gennaio 2023",
+      "artifact": "literature/sources.json",
+      "url": "https://isa-afp.org/entries/Cook_Levin.html"
+    },
+    {
+      "id": "REF-ALE26",
+      "type": "Reference",
+      "label": "Yaroslav Alekseev, A Lower Bound for Polynomial Calculus with Extension Rule, Theory of Computing 22(4), 21 giugno 2026, pp. 1–29",
+      "artifact": "literature/sources.json",
+      "url": "https://theoryofcomputing.org/articles/v022a004/"
+    },
+    {
+      "id": "REF-AW09",
+      "type": "Reference",
+      "label": "Scott Aaronson e Avi Wigderson, Algebrization: A New Barrier in Complexity Theory, ACM Transactions on Computation Theory 1(1), 2009",
+      "artifact": "literature/sources.json",
+      "url": "https://www.scottaaronson.com/papers/alg.pdf"
+    },
+    {
+      "id": "REF-BGS75",
+      "type": "Reference",
+      "label": "Theodore Baker, John Gill e Robert Solovay, Relativizations of the P =? NP Question, SIAM Journal on Computing 4(4), 1975",
+      "artifact": "literature/sources.json",
+      "url": "https://doi.org/10.1137/0204037"
+    },
+    {
+      "id": "REF-BIP19",
+      "type": "Reference",
+      "label": "Peter Bürgisser, Christian Ikenmeyer e Greta Panova, No Occurrence Obstructions in Geometric Complexity Theory, Journal of the AMS 32(1), 2019, pp. 163–193",
+      "artifact": "literature/sources.json",
+      "url": "https://arxiv.org/abs/1604.06431"
+    },
+    {
+      "id": "REF-BLU17",
+      "type": "Reference",
+      "label": "Norbert Blum, The mistake in “A Solution of the P versus NP Problem”, nota dell’autore, 11 ottobre 2017",
+      "artifact": "literature/sources.json",
+      "url": "https://theory.cs.uni-bonn.de/blum/PvsNP/mistake.pdf"
+    },
+    {
+      "id": "REF-BRY86",
+      "type": "Reference",
+      "label": "Randal E. Bryant, Graph-Based Algorithms for Boolean Function Manipulation, IEEE Transactions on Computers C-35(8), 1986, pp. 677–691",
+      "artifact": "literature/sources.json",
+      "url": "https://sites.poli.usp.br/d/psi5742/pdf/bdd_bryant.pdf"
+    },
+    {
+      "id": "REF-BS17",
+      "type": "Reference",
+      "label": "Simone Bova e Friedrich Slivovsky, On Compiling Structured CNFs to OBDDs, Theory of Computing Systems 61, 2017, pp. 637–655",
+      "artifact": "literature/sources.json",
+      "url": "https://link.springer.com/article/10.1007/s00224-016-9715-z"
+    },
+    {
+      "id": "REF-BSW01",
+      "type": "Reference",
+      "label": "Eli Ben-Sasson e Avi Wigderson, Short Proofs Are Narrow—Resolution Made Simple, Journal of the ACM 48(2), 2001, pp. 149–169",
+      "artifact": "literature/sources.json",
+      "url": "https://people.inf.ethz.ch/emo/SatSem05/Papers/BensassonWidgerson01.pdf"
+    },
+    {
+      "id": "REF-BTV11",
+      "type": "Reference",
+      "label": "Binh-Minh Bui-Xuan, Jan Arne Telle e Martin Vatshelle, Boolean-width of graphs, Theoretical Computer Science 412(39), 2011, pp. 5187–5204",
+      "artifact": "literature/sources.json",
+      "url": "https://doi.org/10.1016/j.tcs.2011.05.022"
+    },
+    {
+      "id": "REF-CC95",
+      "type": "Reference",
+      "label": "Leizhen Cai e Derek G. Corneil, Tree Spanners, SIAM Journal on Discrete Mathematics 8(3), 1995, pp. 359–387",
+      "artifact": "literature/sources.json",
+      "url": "https://www.cs.cuhk.hk/~lcai/papers/tree-spanner.pdf"
+    },
+    {
+      "id": "REF-CMI",
+      "type": "Reference",
+      "label": "Clay Mathematics Institute, P vs NP, scheda istituzionale",
+      "artifact": "literature/sources.json",
+      "url": "https://www.claymath.org/millennium/p-vs-np/"
+    },
+    {
+      "id": "REF-COOK-CMI",
+      "type": "Reference",
+      "label": "Stephen A. Cook, The P versus NP Problem, descrizione ufficiale in The Millennium Prize Problems",
+      "artifact": "literature/sources.json",
+      "url": "https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf"
+    },
+    {
+      "id": "REF-COOK71",
+      "type": "Reference",
+      "label": "Stephen A. Cook, The Complexity of Theorem-Proving Procedures, STOC 1971, pp. 151–158",
+      "artifact": "literature/sources.json",
+      "url": "https://www.cs.toronto.edu/~sacook/homepage/1971.pdf"
+    },
+    {
+      "id": "REF-CR79",
+      "type": "Reference",
+      "label": "Stephen A. Cook e Robert A. Reckhow, The Relative Efficiency of Propositional Proof Systems, Journal of Symbolic Logic 44(1), 1979, pp. 36–50",
+      "artifact": "literature/sources.json",
+      "url": "https://www.cs.utoronto.ca/~sacook/homepage/cook_reckhow.pdf"
+    },
+    {
+      "id": "REF-DEO10",
+      "type": "Reference",
+      "label": "Larry Hardesty, 3 questions: P vs. NP, intervista a Scott Aaronson, MIT News, 17 agosto 2010",
+      "artifact": "literature/sources.json",
+      "url": "https://news.mit.edu/2010/3q-pnp"
+    },
+    {
+      "id": "REF-FRE82",
+      "type": "Reference",
+      "label": "Eugene C. Freuder, A Sufficient Condition for Backtrack-Free Search, Journal of the ACM 29(1), 1982, pp. 24–32",
+      "artifact": "literature/sources.json",
+      "url": "https://www.cs.cmu.edu/~arielpro/mfai_papers/jacm82.pdf"
+    },
+    {
+      "id": "REF-GJK26",
+      "type": "Reference",
+      "label": "Halley Goldberg, Mandar Juvekar e Valentine Kabanets, Non-Levin NP-Hardness of Implicit MCSP and PAC Learning under Few Assumptions, ECCC TR26-091, 4 giugno 2026",
+      "artifact": "literature/sources.json",
+      "url": "https://eccc.weizmann.ac.il/report/2026/091/"
+    },
+    {
+      "id": "REF-HI25",
+      "type": "Reference",
+      "label": "Shuichi Hirahara e Rahul Ilango, NP-hardness of the Minimum Circuit Size Problem from Well-Studied Assumptions, FOCS 2025",
+      "artifact": "literature/sources.json",
+      "url": "https://www.rahulilango.com/papers/MCSP-Proceedings-2025.pdf"
+    },
+    {
+      "id": "REF-HIR22",
+      "type": "Reference",
+      "label": "Shuichi Hirahara, NP-Hardness of Learning Programs and Partial MCSP, FOCS 2022",
+      "artifact": "literature/sources.json",
+      "url": "https://ieee-focs.org/FOCS-2022-Papers/pdfs/FOCS2022-4Bu7jGV9xIcveUWYj3oWoi/551900a968/551900a968.pdf"
+    },
+    {
+      "id": "REF-HK80",
+      "type": "Reference",
+      "label": "Frank Harary e Jerald A. Kabell, A Simple Algorithm to Detect Balance in Signed Graphs, Mathematical Social Sciences 1(2), 1980, pp. 131–136",
+      "artifact": "literature/sources.json",
+      "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/23150/0000075.pdf?sequence=1"
+    },
+    {
+      "id": "REF-HS65",
+      "type": "Reference",
+      "label": "Juris Hartmanis e Richard E. Stearns, On the Computational Complexity of Algorithms, Transactions of the AMS 117, 1965, pp. 285–306",
+      "artifact": "literature/sources.json",
+      "url": "https://www3.risc.jku.at/people/schreine/courses/compcomp/HartmanisStearns1965.pdf"
+    },
+    {
+      "id": "REF-IW97",
+      "type": "Reference",
+      "label": "Russell Impagliazzo e Avi Wigderson, P = BPP if E Requires Exponential Circuits: Derandomizing the XOR Lemma, STOC 1997",
+      "artifact": "literature/sources.json",
+      "url": "https://www.math.ias.edu/~avi/PUBLICATIONS/MYPAPERS/IW97/proc.pdf"
+    },
+    {
+      "id": "REF-KARP72",
+      "type": "Reference",
+      "label": "Richard M. Karp, Reducibility among Combinatorial Problems, in Complexity of Computer Computations, 1972, pp. 85–103",
+      "artifact": "literature/sources.json",
+      "url": "https://www2.seas.gwu.edu/~simhaweb/champalg/tsp/papers/KarpOriginal.pdf"
+    },
+    {
+      "id": "REF-KAS08",
+      "type": "Reference",
+      "label": "Navin Kashyap, Matroid Pathwidth and Code Trellis Complexity, SIAM Journal on Discrete Mathematics 22(1), 2008",
+      "artifact": "literature/sources.json",
+      "url": "https://doi.org/10.1137/070691152"
+    },
+    {
+      "id": "REF-KC00",
+      "type": "Reference",
+      "label": "Valentine Kabanets e Jin-Yi Cai, Circuit Minimization Problem, STOC 2000",
+      "artifact": "literature/sources.json",
+      "url": "https://www2.cs.sfu.ca/~kabanets/Research/circuit.html"
+    },
+    {
+      "id": "REF-KN97",
+      "type": "Reference",
+      "label": "Eyal Kushilevitz e Noam Nisan, Communication Complexity, Cambridge University Press, 1997, cap. 1",
+      "artifact": "literature/sources.json",
+      "url": "https://assets.cambridge.org/97805210/29834/excerpt/9780521029834_excerpt.pdf"
+    },
+    {
+      "id": "REF-LEVIN73",
+      "type": "Reference",
+      "label": "Leonid A. Levin, Universal Sequential Search Problems, Problems of Information Transmission 9(3), 1973, pp. 265–266",
+      "artifact": "literature/sources.json",
+      "url": "https://www.mathnet.ru/eng/ppi914"
+    },
+    {
+      "id": "REF-LP20",
+      "type": "Reference",
+      "label": "Yanyi Liu e Rafael Pass, On One-Way Functions and Kolmogorov Complexity, FOCS 2020",
+      "artifact": "literature/sources.json",
+      "url": "https://eprint.iacr.org/2020/423.pdf"
+    },
+    {
+      "id": "REF-RR97",
+      "type": "Reference",
+      "label": "Alexander A. Razborov e Steven Rudich, Natural Proofs, Journal of Computer and System Sciences 55(1), 1997, pp. 24–35",
+      "artifact": "literature/sources.json",
+      "url": "https://www.cs.toronto.edu/tss/files/papers/1-s2.0-S002200009791494X-main.pdf"
+    },
+    {
+      "id": "REF-SCH78",
+      "type": "Reference",
+      "label": "Thomas J. Schaefer, The Complexity of Satisfiability Problems, STOC 1978, pp. 216–226",
+      "artifact": "literature/sources.json",
+      "url": "https://www.khoury.northeastern.edu/home/lieber/courses/csg260/f06/materials/papers/max-sat/p216-schaefer.pdf"
+    },
+    {
+      "id": "REF-VAL79",
+      "type": "Reference",
+      "label": "Leslie G. Valiant, Completeness Classes in Algebra, STOC 1979, pp. 249–261",
+      "artifact": "literature/sources.json",
+      "url": "https://sites.math.washington.edu/~billey/colombia/references/valiant.completeness.1979.pdf"
+    },
+    {
+      "id": "REF-WEG00",
+      "type": "Reference",
+      "label": "Ingo Wegener, Branching Programs and Binary Decision Diagrams: Theory and Applications, SIAM, 2000, capp. 3–4",
+      "artifact": "literature/sources.json",
+      "url": "https://epubs.siam.org/doi/10.1137/1.9780898719789.ch3"
+    },
+    {
+      "id": "REF-WIL14",
+      "type": "Reference",
+      "label": "Ryan Williams, Nonuniform ACC Circuit Lower Bounds, Journal of the ACM 61(1), 2014, art. 2",
+      "artifact": "literature/sources.json",
+      "url": "https://people.engr.tamu.edu/j-chen3/courses/637/2020/reading/p3.pdf"
+    },
+    {
+      "id": "REF-WIL25",
+      "type": "Reference",
+      "label": "Ryan Williams, Simulating Time with Square-Root Space, STOC 2025",
+      "artifact": "literature/sources.json",
+      "url": "https://people.csail.mit.edu/rrw/time-vs-space.pdf"
+    },
+    {
+      "id": "RES-01",
+      "type": "Experiment",
+      "label": "Fra le 256 formule del vocabolario normalizzato non vuoto di clausole su due variabili, 95 sono SAT, 161 UNSAT, 11 minimali UNSAT e una sola UNSAT senza unità.",
+      "reference_ids": [
+        "REF-CR79",
+        "REF-BSW01"
+      ]
+    },
+    {
+      "id": "RES-02",
+      "type": "Conjecture",
+      "label": "La propagazione unitaria dall’assegnamento vuoto trova un conflitto in ogni 2-CNF insoddisfacibile normalizzata.",
+      "reference_ids": [
+        "REF-BSW01"
+      ]
+    },
+    {
+      "id": "SAT-01",
+      "type": "Lemma",
+      "label": "Per m uguaglianze disgiunte il numero di residui a un taglio arbitrario è 2^k+1[c>0], con k coppie attraversanti e c coppie già complete.",
+      "reference_ids": [
+        "REF-BRY86",
+        "REF-KN97"
+      ]
+    },
+    {
+      "id": "SAT-02",
+      "type": "Lemma",
+      "label": "Per un sistema affine consistente, al taglio U|V si hanno 2^d residui vivi, d=rank A_U+rank A_V−rank A, e il residuo falso compare se rank A_U>d. Se il sistema è inconsistente esiste il solo residuo falso.",
+      "reference_ids": [
+        "REF-KAS08"
+      ]
+    },
+    {
+      "id": "SAT-03",
+      "type": "Lemma",
+      "label": "Per sole implicazioni bipartite x_i→y_j il numero di residui vivi è il numero di unioni di vicinati distinti sul lato y.",
+      "reference_ids": [
+        "REF-BTV11"
+      ]
+    },
+    {
+      "id": "SAT-04",
+      "type": "Lemma",
+      "label": "Per n≥3 il massimo dei residui non vuoti K(D), su digrafi semplici senza cappi debolmente connessi con implicazioni diagonali e parità, è 2^n−n. Per n≥4 l’unico massimizzatore a isomorfismo è la stella entrante.",
+      "reference_ids": [
+        "REF-BRY86",
+        "REF-BTV11",
+        "REF-KAS08"
+      ]
+    },
+    {
+      "id": "SAT-05",
+      "type": "Conjecture",
+      "label": "Per n≥4, esclusa la stella entrante, il massimo K su ogni orientazione di albero semplice è 3·2^(n−2)−n+2.",
+      "reference_ids": [
+        "REF-BRY86",
+        "REF-BTV11",
+        "REF-KAS08"
+      ]
+    },
+    {
+      "id": "SAT-06",
+      "type": "Lemma",
+      "label": "Per n≥4 la stella entrante con un braccio suddiviso orientato verso il centro realizza K=3·2^(n−2)−n+2.",
+      "reference_ids": [
+        "REF-BRY86",
+        "REF-BTV11",
+        "REF-KAS08"
+      ]
+    },
+    {
+      "id": "SAT-07",
+      "type": "Lemma",
+      "label": "Sia n≥4. Se s→a e a ha archi verso due distinti pozzi b,d, allora K(D)≤3·2^(n−2)−n+1 per la relazione ibrida.",
+      "reference_ids": [
+        "REF-BRY86",
+        "REF-BTV11",
+        "REF-KAS08"
+      ]
+    },
+    {
+      "id": "SAT-ALG",
+      "type": "Algorithm",
+      "label": "Il solver a maschere decide ogni CNF con ordine esplicito; al taglio di w clausole attraversanti memorizza al più 2^w+1 maschere.",
+      "reference_ids": [
+        "REF-BRY86",
+        "REF-BS17"
+      ]
+    },
+    {
+      "id": "SAT-MONOTONE",
+      "type": "Conjecture",
+      "label": "Per i digrafi debolmente connessi l’aggiunta di un’implicazione non può aumentare il numero K di residui vivi al taglio.",
+      "reference_ids": [
+        "REF-BRY86",
+        "REF-BTV11",
+        "REF-KAS08"
+      ]
+    },
+    {
+      "id": "SAT-WIDTHFALSE",
+      "type": "Conjecture",
+      "label": "Il numero di stati del compilatore esplicito a maschere a ogni taglio è sempre polinomiale nella taglia binaria dell’input per qualsiasi ordine dato.",
+      "reference_ids": [
+        "REF-BRY86",
+        "REF-BS17"
+      ]
+    },
+    {
+      "id": "THM-CL",
+      "type": "Theorem",
+      "label": "Completezza many-one di SAT, teorema esterno",
+      "artifact": "definitions/problem.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": "BAR-ALG",
+      "relation": "DEPENDS_ON",
+      "target": "REF-AW09"
+    },
+    {
+      "source": "BAR-NAT",
+      "relation": "DEPENDS_ON",
+      "target": "REF-RR97"
+    },
+    {
+      "source": "BAR-REL",
+      "relation": "DEPENDS_ON",
+      "target": "REF-BGS75"
+    },
+    {
+      "source": "DIR-NONLOCAL",
+      "relation": "DEPENDS_ON",
+      "target": "PC-ORDER"
+    },
+    {
+      "source": "EV-21E26B948FEA",
+      "relation": "INVALIDATES",
+      "target": "RES-02"
+    },
+    {
+      "source": "EV-6B67D232C378",
+      "relation": "INVALIDATES",
+      "target": "SAT-WIDTHFALSE"
+    },
+    {
+      "source": "EV-A0286906C891",
+      "relation": "INVALIDATES",
+      "target": "PC-LOCALFALSE"
+    },
+    {
+      "source": "EV-A0286906C891",
+      "relation": "INVALIDATES",
+      "target": "PC-ONE"
+    },
+    {
+      "source": "EV-A0286906C891",
+      "relation": "INVALIDATES",
+      "target": "PC-ORDERFALSE"
+    },
+    {
+      "source": "EV-A0286906C891",
+      "relation": "INVALIDATES",
+      "target": "PC-POLICY"
+    },
+    {
+      "source": "EV-D5A7020AC991",
+      "relation": "INVALIDATES",
+      "target": "SAT-MONOTONE"
+    },
+    {
+      "source": "F-CLASS",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-MODEL"
+    },
+    {
+      "source": "F-CLASS",
+      "relation": "DEPENDS_ON",
+      "target": "F-MODEL"
+    },
+    {
+      "source": "F-CLASS",
+      "relation": "REQUIRES",
+      "target": "AX-CHOICE"
+    },
+    {
+      "source": "F-CLASS",
+      "relation": "REQUIRES",
+      "target": "AX-PROP"
+    },
+    {
+      "source": "F-CLASS",
+      "relation": "REQUIRES",
+      "target": "AX-QUOT"
+    },
+    {
+      "source": "F-CLASS",
+      "relation": "VERIFIED_BY",
+      "target": "EV-65ED3615F4DB"
+    },
+    {
+      "source": "F-CLASS",
+      "relation": "VERIFIED_BY",
+      "target": "EV-9C65FCF6C833"
+    },
+    {
+      "source": "F-CLASS",
+      "relation": "VERIFIED_BY",
+      "target": "EV-F12E6D0C7BFC"
+    },
+    {
+      "source": "F-COMPLETE",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-MODEL"
+    },
+    {
+      "source": "F-COMPLETE",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-RED"
+    },
+    {
+      "source": "F-COMPLETE",
+      "relation": "DEPENDS_ON",
+      "target": "F-CLASS"
+    },
+    {
+      "source": "F-COMPLETE",
+      "relation": "REQUIRES",
+      "target": "ASM-CLOSURE"
+    },
+    {
+      "source": "F-COMPLETE",
+      "relation": "REQUIRES",
+      "target": "ASM-COMPLETE"
+    },
+    {
+      "source": "F-COMPLETE",
+      "relation": "REQUIRES",
+      "target": "AX-PROP"
+    },
+    {
+      "source": "F-COMPLETE",
+      "relation": "REQUIRES",
+      "target": "AX-QUOT"
+    },
+    {
+      "source": "F-COMPLETE",
+      "relation": "VERIFIED_BY",
+      "target": "EV-65ED3615F4DB"
+    },
+    {
+      "source": "F-COMPLETE",
+      "relation": "VERIFIED_BY",
+      "target": "EV-9C65FCF6C833"
+    },
+    {
+      "source": "F-EQ",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-CUT"
+    },
+    {
+      "source": "F-EQ",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-SAT"
+    },
+    {
+      "source": "F-EQ",
+      "relation": "REQUIRES",
+      "target": "AX-CHOICE"
+    },
+    {
+      "source": "F-EQ",
+      "relation": "REQUIRES",
+      "target": "AX-PROP"
+    },
+    {
+      "source": "F-EQ",
+      "relation": "REQUIRES",
+      "target": "AX-QUOT"
+    },
+    {
+      "source": "F-EQ",
+      "relation": "VERIFIED_BY",
+      "target": "EV-50AC9EDD6B6C"
+    },
+    {
+      "source": "F-EQ",
+      "relation": "VERIFIED_BY",
+      "target": "EV-65ED3615F4DB"
+    },
+    {
+      "source": "F-HCOUNT",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-CUT"
+    },
+    {
+      "source": "F-HCOUNT",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-HYB"
+    },
+    {
+      "source": "F-HCOUNT",
+      "relation": "DEPENDS_ON",
+      "target": "F-HYBRID"
+    },
+    {
+      "source": "F-HCOUNT",
+      "relation": "REQUIRES",
+      "target": "AX-CHOICE"
+    },
+    {
+      "source": "F-HCOUNT",
+      "relation": "REQUIRES",
+      "target": "AX-PROP"
+    },
+    {
+      "source": "F-HCOUNT",
+      "relation": "REQUIRES",
+      "target": "AX-QUOT"
+    },
+    {
+      "source": "F-HCOUNT",
+      "relation": "VERIFIED_BY",
+      "target": "EV-65ED3615F4DB"
+    },
+    {
+      "source": "F-HCOUNT",
+      "relation": "VERIFIED_BY",
+      "target": "EV-E8B0217585A9"
+    },
+    {
+      "source": "F-HYBRID",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-CUT"
+    },
+    {
+      "source": "F-HYBRID",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-HYB"
+    },
+    {
+      "source": "F-HYBRID",
+      "relation": "REQUIRES",
+      "target": "AX-CHOICE"
+    },
+    {
+      "source": "F-HYBRID",
+      "relation": "REQUIRES",
+      "target": "AX-PROP"
+    },
+    {
+      "source": "F-HYBRID",
+      "relation": "REQUIRES",
+      "target": "AX-QUOT"
+    },
+    {
+      "source": "F-HYBRID",
+      "relation": "VERIFIED_BY",
+      "target": "EV-16F56F9BC421"
+    },
+    {
+      "source": "F-HYBRID",
+      "relation": "VERIFIED_BY",
+      "target": "EV-65ED3615F4DB"
+    },
+    {
+      "source": "F-MODEL",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-MODEL"
+    },
+    {
+      "source": "F-MODEL",
+      "relation": "REQUIRES",
+      "target": "AX-CHOICE"
+    },
+    {
+      "source": "F-MODEL",
+      "relation": "REQUIRES",
+      "target": "AX-PROP"
+    },
+    {
+      "source": "F-MODEL",
+      "relation": "VERIFIED_BY",
+      "target": "EV-65ED3615F4DB"
+    },
+    {
+      "source": "F-MODEL",
+      "relation": "VERIFIED_BY",
+      "target": "EV-9C65FCF6C833"
+    },
+    {
+      "source": "F-MODEL",
+      "relation": "VERIFIED_BY",
+      "target": "EV-F12E6D0C7BFC"
+    },
+    {
+      "source": "F-RED",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-MODEL"
+    },
+    {
+      "source": "F-RED",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-RED"
+    },
+    {
+      "source": "F-RED",
+      "relation": "DEPENDS_ON",
+      "target": "F-MODEL"
+    },
+    {
+      "source": "F-RED",
+      "relation": "REQUIRES",
+      "target": "AX-PROP"
+    },
+    {
+      "source": "F-RED",
+      "relation": "VERIFIED_BY",
+      "target": "EV-65ED3615F4DB"
+    },
+    {
+      "source": "F-RED",
+      "relation": "VERIFIED_BY",
+      "target": "EV-F8E124A3BD22"
+    },
+    {
+      "source": "F-RES",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-RES"
+    },
+    {
+      "source": "F-RES",
+      "relation": "REQUIRES",
+      "target": "AX-PROP"
+    },
+    {
+      "source": "F-RES",
+      "relation": "REQUIRES",
+      "target": "AX-QUOT"
+    },
+    {
+      "source": "F-RES",
+      "relation": "VERIFIED_BY",
+      "target": "EV-65ED3615F4DB"
+    },
+    {
+      "source": "F-RES",
+      "relation": "VERIFIED_BY",
+      "target": "EV-F2C0D9DCFB88"
+    },
+    {
+      "source": "GOAL-SATIN",
+      "relation": "DEPENDS_ON",
+      "target": "THM-CL"
+    },
+    {
+      "source": "GOAL-SATOUT",
+      "relation": "DEPENDS_ON",
+      "target": "THM-CL"
+    },
+    {
+      "source": "GRAPH-01",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-GRAPH"
+    },
+    {
+      "source": "GRAPH-01",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-SAT"
+    },
+    {
+      "source": "GRAPH-01",
+      "relation": "VERIFIED_BY",
+      "target": "EV-B513317AD440"
+    },
+    {
+      "source": "GRAPH-01",
+      "relation": "VERIFIED_BY",
+      "target": "EV-CFCBA11D5A73"
+    },
+    {
+      "source": "MC-CENSUS-2",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-NOR"
+    },
+    {
+      "source": "MC-CENSUS-2",
+      "relation": "VERIFIED_BY",
+      "target": "EV-54CCA6CA94C6"
+    },
+    {
+      "source": "MC-CENSUS-2",
+      "relation": "VERIFIED_BY",
+      "target": "EV-7A800CA1391F"
+    },
+    {
+      "source": "PC-CNF",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-PC"
+    },
+    {
+      "source": "PC-CNF",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-SAT"
+    },
+    {
+      "source": "PC-CNF",
+      "relation": "DEPENDS_ON",
+      "target": "PC-LOCAL"
+    },
+    {
+      "source": "PC-CNF",
+      "relation": "VERIFIED_BY",
+      "target": "EV-4B3265C7BF58"
+    },
+    {
+      "source": "PC-CNF",
+      "relation": "VERIFIED_BY",
+      "target": "EV-BEC8C2BAD0E6"
+    },
+    {
+      "source": "PC-LOCAL",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-PC"
+    },
+    {
+      "source": "PC-LOCAL",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-SAT"
+    },
+    {
+      "source": "PC-LOCAL",
+      "relation": "DEPENDS_ON",
+      "target": "PC-POT"
+    },
+    {
+      "source": "PC-LOCAL",
+      "relation": "VERIFIED_BY",
+      "target": "EV-4B3265C7BF58"
+    },
+    {
+      "source": "PC-LOCAL",
+      "relation": "VERIFIED_BY",
+      "target": "EV-BEC8C2BAD0E6"
+    },
+    {
+      "source": "PC-LOCALFALSE",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-PC"
+    },
+    {
+      "source": "PC-LOCALFALSE",
+      "relation": "DEPENDS_ON",
+      "target": "PC-MIN"
+    },
+    {
+      "source": "PC-LOCALFALSE",
+      "relation": "VERIFIED_BY",
+      "target": "EV-4B3265C7BF58"
+    },
+    {
+      "source": "PC-LOCALFALSE",
+      "relation": "VERIFIED_BY",
+      "target": "EV-A0286906C891"
+    },
+    {
+      "source": "PC-LOCALFALSE",
+      "relation": "VERIFIED_BY",
+      "target": "EV-BEC8C2BAD0E6"
+    },
+    {
+      "source": "PC-MIN",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-PC"
+    },
+    {
+      "source": "PC-MIN",
+      "relation": "DEPENDS_ON",
+      "target": "PC-LOCAL"
+    },
+    {
+      "source": "PC-MIN",
+      "relation": "VERIFIED_BY",
+      "target": "EV-4B3265C7BF58"
+    },
+    {
+      "source": "PC-MIN",
+      "relation": "VERIFIED_BY",
+      "target": "EV-BEC8C2BAD0E6"
+    },
+    {
+      "source": "PC-ONE",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-PC"
+    },
+    {
+      "source": "PC-ONE",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-PORT"
+    },
+    {
+      "source": "PC-ONE",
+      "relation": "DEPENDS_ON",
+      "target": "PC-PORT2"
+    },
+    {
+      "source": "PC-ONE",
+      "relation": "VERIFIED_BY",
+      "target": "EV-27AF0EAC62D6"
+    },
+    {
+      "source": "PC-ONE",
+      "relation": "VERIFIED_BY",
+      "target": "EV-7B1D359D0C2C"
+    },
+    {
+      "source": "PC-ONE",
+      "relation": "VERIFIED_BY",
+      "target": "EV-A0286906C891"
+    },
+    {
+      "source": "PC-ORDER",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-PC"
+    },
+    {
+      "source": "PC-ORDER",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-PORT"
+    },
+    {
+      "source": "PC-ORDER",
+      "relation": "IMPLIES",
+      "target": "DIR-NONLOCAL"
+    },
+    {
+      "source": "PC-ORDER",
+      "relation": "VERIFIED_BY",
+      "target": "EV-27CB904EAB4E"
+    },
+    {
+      "source": "PC-ORDER",
+      "relation": "VERIFIED_BY",
+      "target": "EV-4B3265C7BF58"
+    },
+    {
+      "source": "PC-ORDER",
+      "relation": "VERIFIED_BY",
+      "target": "EV-7AECC3D39444"
+    },
+    {
+      "source": "PC-ORDERFALSE",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-PC"
+    },
+    {
+      "source": "PC-ORDERFALSE",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-PORT"
+    },
+    {
+      "source": "PC-ORDERFALSE",
+      "relation": "DEPENDS_ON",
+      "target": "PC-ORDER"
+    },
+    {
+      "source": "PC-ORDERFALSE",
+      "relation": "VERIFIED_BY",
+      "target": "EV-27CB904EAB4E"
+    },
+    {
+      "source": "PC-ORDERFALSE",
+      "relation": "VERIFIED_BY",
+      "target": "EV-7AECC3D39444"
+    },
+    {
+      "source": "PC-ORDERFALSE",
+      "relation": "VERIFIED_BY",
+      "target": "EV-A0286906C891"
+    },
+    {
+      "source": "PC-POLICY",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-PC"
+    },
+    {
+      "source": "PC-POLICY",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-PORT"
+    },
+    {
+      "source": "PC-POLICY",
+      "relation": "VERIFIED_BY",
+      "target": "EV-4B3265C7BF58"
+    },
+    {
+      "source": "PC-POLICY",
+      "relation": "VERIFIED_BY",
+      "target": "EV-7AECC3D39444"
+    },
+    {
+      "source": "PC-POLICY",
+      "relation": "VERIFIED_BY",
+      "target": "EV-A0286906C891"
+    },
+    {
+      "source": "PC-PORT2",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-PC"
+    },
+    {
+      "source": "PC-PORT2",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-PORT"
+    },
+    {
+      "source": "PC-PORT2",
+      "relation": "DEPENDS_ON",
+      "target": "PC-POT"
+    },
+    {
+      "source": "PC-PORT2",
+      "relation": "SPECIALIZES",
+      "target": "PC-PORTK"
+    },
+    {
+      "source": "PC-PORT2",
+      "relation": "VERIFIED_BY",
+      "target": "EV-27AF0EAC62D6"
+    },
+    {
+      "source": "PC-PORT2",
+      "relation": "VERIFIED_BY",
+      "target": "EV-4B3265C7BF58"
+    },
+    {
+      "source": "PC-PORT2",
+      "relation": "VERIFIED_BY",
+      "target": "EV-7B1D359D0C2C"
+    },
+    {
+      "source": "PC-PORT3",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-PC"
+    },
+    {
+      "source": "PC-PORT3",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-PORT"
+    },
+    {
+      "source": "PC-PORT3",
+      "relation": "DEPENDS_ON",
+      "target": "PC-PORTK"
+    },
+    {
+      "source": "PC-PORT3",
+      "relation": "VERIFIED_BY",
+      "target": "EV-27AF0EAC62D6"
+    },
+    {
+      "source": "PC-PORT3",
+      "relation": "VERIFIED_BY",
+      "target": "EV-4B3265C7BF58"
+    },
+    {
+      "source": "PC-PORTK",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-PC"
+    },
+    {
+      "source": "PC-PORTK",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-PORT"
+    },
+    {
+      "source": "PC-PORTK",
+      "relation": "VERIFIED_BY",
+      "target": "EV-9E68D4812407"
+    },
+    {
+      "source": "PC-PORTK",
+      "relation": "VERIFIED_BY",
+      "target": "EV-F8B7CAABD4DC"
+    },
+    {
+      "source": "PC-POT",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-PC"
+    },
+    {
+      "source": "PC-POT",
+      "relation": "VERIFIED_BY",
+      "target": "EV-4B3265C7BF58"
+    },
+    {
+      "source": "PC-POT",
+      "relation": "VERIFIED_BY",
+      "target": "EV-BEC8C2BAD0E6"
+    },
+    {
+      "source": "PC-POT",
+      "relation": "VERIFIED_BY",
+      "target": "EV-EF5DC46A851B"
+    },
+    {
+      "source": "PC-TRACE",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-PC"
+    },
+    {
+      "source": "PC-TRACE",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-TRACE"
+    },
+    {
+      "source": "PC-TRACE",
+      "relation": "VERIFIED_BY",
+      "target": "EV-EA6AB5C52898"
+    },
+    {
+      "source": "PC-TRACE",
+      "relation": "VERIFIED_BY",
+      "target": "EV-FE4D9DF6ACA1"
+    },
+    {
+      "source": "PNP-EQUAL",
+      "relation": "CONTRADICTS",
+      "target": "PNP-SEPARATE"
+    },
+    {
+      "source": "PNP-EQUAL",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-MODEL"
+    },
+    {
+      "source": "PNP-EQUAL",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-RED"
+    },
+    {
+      "source": "PNP-EQUAL",
+      "relation": "EQUIVALENT_TO",
+      "target": "GOAL-SATIN"
+    },
+    {
+      "source": "PNP-EQUAL",
+      "relation": "VERIFIED_BY",
+      "target": "EV-1BB24AC5ECEB"
+    },
+    {
+      "source": "PNP-SEPARATE",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-MODEL"
+    },
+    {
+      "source": "PNP-SEPARATE",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-RED"
+    },
+    {
+      "source": "PNP-SEPARATE",
+      "relation": "EQUIVALENT_TO",
+      "target": "GOAL-SATOUT"
+    },
+    {
+      "source": "PNP-SEPARATE",
+      "relation": "VERIFIED_BY",
+      "target": "EV-1BB24AC5ECEB"
+    },
+    {
+      "source": "RES-01",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-RES"
+    },
+    {
+      "source": "RES-01",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-SAT"
+    },
+    {
+      "source": "RES-01",
+      "relation": "VERIFIED_BY",
+      "target": "EV-B513317AD440"
+    },
+    {
+      "source": "RES-01",
+      "relation": "VERIFIED_BY",
+      "target": "EV-BE2E76C97E84"
+    },
+    {
+      "source": "RES-02",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-RES"
+    },
+    {
+      "source": "RES-02",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-SAT"
+    },
+    {
+      "source": "RES-02",
+      "relation": "VERIFIED_BY",
+      "target": "EV-21E26B948FEA"
+    },
+    {
+      "source": "RES-02",
+      "relation": "VERIFIED_BY",
+      "target": "EV-B513317AD440"
+    },
+    {
+      "source": "RES-02",
+      "relation": "VERIFIED_BY",
+      "target": "EV-BE2E76C97E84"
+    },
+    {
+      "source": "SAT-01",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-CUT"
+    },
+    {
+      "source": "SAT-01",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-SAT"
+    },
+    {
+      "source": "SAT-01",
+      "relation": "GENERALIZES",
+      "target": "F-EQ"
+    },
+    {
+      "source": "SAT-01",
+      "relation": "VERIFIED_BY",
+      "target": "EV-06405C80CE13"
+    },
+    {
+      "source": "SAT-01",
+      "relation": "VERIFIED_BY",
+      "target": "EV-9DAFC48B7928"
+    },
+    {
+      "source": "SAT-01",
+      "relation": "VERIFIED_BY",
+      "target": "EV-EF5DC46A851B"
+    },
+    {
+      "source": "SAT-02",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-AFF"
+    },
+    {
+      "source": "SAT-02",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-CUT"
+    },
+    {
+      "source": "SAT-02",
+      "relation": "VERIFIED_BY",
+      "target": "EV-06405C80CE13"
+    },
+    {
+      "source": "SAT-02",
+      "relation": "VERIFIED_BY",
+      "target": "EV-9DAFC48B7928"
+    },
+    {
+      "source": "SAT-02",
+      "relation": "VERIFIED_BY",
+      "target": "EV-EF5DC46A851B"
+    },
+    {
+      "source": "SAT-03",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-CUT"
+    },
+    {
+      "source": "SAT-03",
+      "relation": "VERIFIED_BY",
+      "target": "EV-06405C80CE13"
+    },
+    {
+      "source": "SAT-03",
+      "relation": "VERIFIED_BY",
+      "target": "EV-EF5DC46A851B"
+    },
+    {
+      "source": "SAT-04",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-CUT"
+    },
+    {
+      "source": "SAT-04",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-HYB"
+    },
+    {
+      "source": "SAT-04",
+      "relation": "DEPENDS_ON",
+      "target": "F-HCOUNT"
+    },
+    {
+      "source": "SAT-04",
+      "relation": "DEPENDS_ON",
+      "target": "F-HYBRID"
+    },
+    {
+      "source": "SAT-04",
+      "relation": "REQUIRES",
+      "target": "AX-CHOICE"
+    },
+    {
+      "source": "SAT-04",
+      "relation": "REQUIRES",
+      "target": "AX-PROP"
+    },
+    {
+      "source": "SAT-04",
+      "relation": "REQUIRES",
+      "target": "AX-QUOT"
+    },
+    {
+      "source": "SAT-04",
+      "relation": "VERIFIED_BY",
+      "target": "EV-03206496EBE3"
+    },
+    {
+      "source": "SAT-04",
+      "relation": "VERIFIED_BY",
+      "target": "EV-65ED3615F4DB"
+    },
+    {
+      "source": "SAT-04",
+      "relation": "VERIFIED_BY",
+      "target": "EV-83A5F8F5E3B1"
+    },
+    {
+      "source": "SAT-04",
+      "relation": "VERIFIED_BY",
+      "target": "EV-9DAFC48B7928"
+    },
+    {
+      "source": "SAT-05",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-CUT"
+    },
+    {
+      "source": "SAT-05",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-HYB"
+    },
+    {
+      "source": "SAT-05",
+      "relation": "DEPENDS_ON",
+      "target": "SAT-06"
+    },
+    {
+      "source": "SAT-05",
+      "relation": "VERIFIED_BY",
+      "target": "EV-4131D99FF161"
+    },
+    {
+      "source": "SAT-05",
+      "relation": "VERIFIED_BY",
+      "target": "EV-B1EEA5108330"
+    },
+    {
+      "source": "SAT-05",
+      "relation": "VERIFIED_BY",
+      "target": "EV-D27949AABC2A"
+    },
+    {
+      "source": "SAT-06",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-CUT"
+    },
+    {
+      "source": "SAT-06",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-HYB"
+    },
+    {
+      "source": "SAT-06",
+      "relation": "SPECIALIZES",
+      "target": "SAT-05"
+    },
+    {
+      "source": "SAT-06",
+      "relation": "VERIFIED_BY",
+      "target": "EV-9DAFC48B7928"
+    },
+    {
+      "source": "SAT-06",
+      "relation": "VERIFIED_BY",
+      "target": "EV-B1EEA5108330"
+    },
+    {
+      "source": "SAT-06",
+      "relation": "VERIFIED_BY",
+      "target": "EV-D27949AABC2A"
+    },
+    {
+      "source": "SAT-07",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-CUT"
+    },
+    {
+      "source": "SAT-07",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-HYB"
+    },
+    {
+      "source": "SAT-07",
+      "relation": "DEPENDS_ON",
+      "target": "F-HYBRID"
+    },
+    {
+      "source": "SAT-07",
+      "relation": "VERIFIED_BY",
+      "target": "EV-369B9D420041"
+    },
+    {
+      "source": "SAT-07",
+      "relation": "VERIFIED_BY",
+      "target": "EV-B1EEA5108330"
+    },
+    {
+      "source": "SAT-ALG",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-CUT"
+    },
+    {
+      "source": "SAT-ALG",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-SAT"
+    },
+    {
+      "source": "SAT-ALG",
+      "relation": "VERIFIED_BY",
+      "target": "EV-9DAFC48B7928"
+    },
+    {
+      "source": "SAT-ALG",
+      "relation": "VERIFIED_BY",
+      "target": "EV-C391959CAC6C"
+    },
+    {
+      "source": "SAT-MONOTONE",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-CUT"
+    },
+    {
+      "source": "SAT-MONOTONE",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-HYB"
+    },
+    {
+      "source": "SAT-MONOTONE",
+      "relation": "VERIFIED_BY",
+      "target": "EV-369B9D420041"
+    },
+    {
+      "source": "SAT-MONOTONE",
+      "relation": "VERIFIED_BY",
+      "target": "EV-B1EEA5108330"
+    },
+    {
+      "source": "SAT-MONOTONE",
+      "relation": "VERIFIED_BY",
+      "target": "EV-D5A7020AC991"
+    },
+    {
+      "source": "SAT-WIDTHFALSE",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-CUT"
+    },
+    {
+      "source": "SAT-WIDTHFALSE",
+      "relation": "DEPENDS_ON",
+      "target": "DEF-SAT"
+    },
+    {
+      "source": "SAT-WIDTHFALSE",
+      "relation": "DEPENDS_ON",
+      "target": "SAT-01"
+    },
+    {
+      "source": "SAT-WIDTHFALSE",
+      "relation": "VERIFIED_BY",
+      "target": "EV-06405C80CE13"
+    },
+    {
+      "source": "SAT-WIDTHFALSE",
+      "relation": "VERIFIED_BY",
+      "target": "EV-6B67D232C378"
+    },
+    {
+      "source": "SAT-WIDTHFALSE",
+      "relation": "VERIFIED_BY",
+      "target": "EV-9DAFC48B7928"
+    },
+    {
+      "source": "THM-CL",
+      "relation": "DEPENDS_ON",
+      "target": "REF-AFP23"
+    },
+    {
+      "source": "THM-CL",
+      "relation": "DEPENDS_ON",
+      "target": "REF-COOK71"
+    }
+  ]
+}

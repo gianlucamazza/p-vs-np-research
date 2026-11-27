@@ -1,0 +1,221 @@
+{
+  "format": 1,
+  "kernel_replay": {
+    "initial_environment": "empty",
+    "roots": 43,
+    "transitive_declarations": 4409,
+    "trust_level": 0
+  },
+  "lake": "Lake version 5.0.0-6caaee8 (Lean version 4.19.0)",
+  "lean_revision": "6caaee842e9495688c1567e78c0e68dbb96942aa",
+  "negative_controls": {
+    "arithmetic_falsehood": "elaborator rejected 0 = 1 by reflexivity",
+    "foreign_axiom": "source audit and transitive axiom audit rejected Added",
+    "kernel_falsehood": "raw kernel rejected True.intro : False with declTypeMismatch",
+    "placeholder": "source audit and transitive axiom audit rejected sorryAx"
+  },
+  "package_revisions": {
+    "Cli": "02dbd02bc00ec4916e99b04b2245b30200e200d0",
+    "LeanSearchClient": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "Qq": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "aesop": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "batteries": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "importGraph": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "plausible": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "proofwidgets": "c4919189477c3221e6a204008998b0d724f49904"
+  },
+  "source_sha256": {
+    "lean/PvsNP.lean": "c7f5008b0e136b0dbd0c856dd27029f2ff388a176bace97470d7a7c2950cf92b",
+    "lean/PvsNP/Equality.lean": "432875da0e52272190ddf45697444ea9daa27424ac1a8cee882448a39ee78d77",
+    "lean/PvsNP/Hybrid.lean": "458a90f8c8338319f542f29fdbc9d9ee451e724d8d30e373fd7e87e7cde0b133",
+    "lean/PvsNP/HybridCount.lean": "48717914a259838a3bea725a993e47a1554e7384879109b44ecdcb364dbbe878",
+    "lean/PvsNP/HybridStar.lean": "6e3e66caa5f0d865125d870548b716a6712a2f96920dd913e9fc207dbb9166bc",
+    "lean/PvsNP/Machines.lean": "51a53ae65aa7a2c5b4f26f37b354a8ae8fcfea077f10710a3fba6572a8591601",
+    "lean/PvsNP/Reductions.lean": "f89d4706e015178664ac522764df7f3973cc2dc578ef646fe86d8e8a505cde15",
+    "lean/PvsNP/Resolution.lean": "525f34acd3a19ea33264f265025f1e33bbc253eb3c796883117d1cdc57f1a3b2",
+    "lean/PvsNP/Resources.lean": "d1f2c5850aa71dc52f032d38aba74c1adf593612d213b8adb92f6af2d8a28d15",
+    "lean/lake-manifest.json": "66488074b82a30e91b3ff1411028c7574682f08417dcdb257d9dba79483785af",
+    "lean/lakefile.toml": "d06cd0a6d9d411cfe8353ee3df5ad4af016aee75eea985ed97f103fcaf811c51",
+    "lean/lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "verification/KernelReplay.lean": "84a9df2fe559d1fb86375a2ec4d8ad06495dd5bf62616c4e4983e89fc5a6b49d",
+    "verification/check.py": "e69ca7ab0aafdfe2edb65b96b95eceb6a04e25a5d23846893cb0ba28dd4f3d04"
+  },
+  "theorems": {
+    "PvsNP.Hybrid.connected_equality_forces_star": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.Hybrid.connected_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.Hybrid.equality_forces_star": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.Hybrid.exact_maximum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.Hybrid.holes_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.Hybrid.language_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.Hybrid.live_plus_losses_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.Hybrid.loopless_equality_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.Hybrid.no_holes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.Hybrid.pair_forces_full": [
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.Hybrid.selected_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.Hybrid.singleton_dead": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.Hybrid.sink_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.Hybrid.star_attains": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.Hybrid.star_connected": [],
+    "PvsNP.Hybrid.star_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.Hybrid.two_target_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.Hybrid.two_target_strict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.Hybrid.upper_no_isolates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.Resolution.derivation_sound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.Resolution.empty_refutation": [
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.complete_criterion": [
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.eqClauses_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.equality_injective": [],
+    "PvsNP.equality_reachable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.equality_tight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.equality_width": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.finite_branch_iff": [
+      "propext"
+    ],
+    "PvsNP.halted_run_stable": [
+      "propext"
+    ],
+    "PvsNP.halted_tick": [
+      "propext"
+    ],
+    "PvsNP.head_distance_le_time": [
+      "Classical.choice",
+      "propext"
+    ],
+    "PvsNP.head_step_bound": [
+      "Classical.choice",
+      "propext"
+    ],
+    "PvsNP.liftDet_run": [
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.output_length_le_time": [
+      "propext"
+    ],
+    "PvsNP.output_step_bound": [
+      "propext"
+    ],
+    "PvsNP.p_subset_exp": [
+      "propext"
+    ],
+    "PvsNP.p_subset_np": [
+      "Quot.sound",
+      "propext"
+    ],
+    "PvsNP.p_subset_pspace": [
+      "Classical.choice",
+      "propext"
+    ],
+    "PvsNP.polyComputes_length": [
+      "propext"
+    ],
+    "PvsNP.prefix_local": [],
+    "PvsNP.reduction_pipeline": [
+      "propext"
+    ],
+    "PvsNP.sequence_bound": [
+      "propext"
+    ],
+    "PvsNP.stream_equality_width": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}
